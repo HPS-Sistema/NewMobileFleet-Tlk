@@ -8,7 +8,7 @@
 importScripts('./build/sw-toolbox.js');
 
 self.toolbox.options.cache = {
-  name: 'ionic-cache-v4'
+  name: 'ionic-cache-v5'
 };
 
 // pre-cache our key assets
