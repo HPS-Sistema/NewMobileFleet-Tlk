@@ -17,8 +17,11 @@
     <preference name="SplashMaintainAspectRatio" value="true" />
     <preference name="FadeSplashScreenDuration" value="300" />
     <preference name="SplashShowOnlyFirstTime" value="false" />
-    <preference name="SplashScreen" value="screen" />
-    <preference name="SplashScreenDelay" value="3000" />
+    <preference name="SplashScreen" value="assets/img/splash.png" />
+    <preference name="SplashScreenBackgroundColor" value="#07142e" />
+    <preference name="SplashScreenWidth" value="180" />
+    <preference name="SplashScreenHeight" value="180" />
+    <preference name="SplashScreenDelay" value="1500" />
     <preference name="ShowSplashScreenSpinner" value="false" />
     <platform name="android">
         <allow-intent href="market:*" />
