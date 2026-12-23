@@ -28999,3 +28999,216 @@ page-welcome button.login {
 page-welcome button.login.activated {
   background-color: gainsboro;
 }
+/* ===== TEMA HPS (cabecalho, barra de abas e menu do veiculo) ===== */
+.toolbar-md .toolbar-background,
+.toolbar-ios .toolbar-background,
+.toolbar-wp .toolbar-background {
+  background: #07142e !important;
+  border-color: transparent !important;
+}
+
+.header-md::after,
+.header-ios::after {
+  background-image: none !important;
+  background: linear-gradient(90deg, #b5121b 0%, #e2481a 50%, #f5a500 100%) !important;
+  height: 2px !important;
+  bottom: -2px !important;
+}
+
+.toolbar-title,
+.toolbar-title-md,
+.toolbar-title-ios {
+  color: #fff !important;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+}
+
+.toolbar .bar-button,
+.toolbar .bar-button-default,
+.toolbar .back-button,
+.toolbar .back-button-icon,
+.toolbar .bar-button-clear,
+.toolbar .bar-button ion-icon {
+  color: #fff !important;
+}
+
+.tabbar,
+.tabs-md .tabbar,
+.tabs-ios .tabbar {
+  background: #07142e !important;
+  border-top: 1px solid rgba(255, 255, 255, 0.08) !important;
+}
+
+.tabs .tab-button,
+.tabs .tab-button .tab-button-icon,
+.tabs .tab-button .tab-button-text {
+  color: rgba(255, 255, 255, 0.6) !important;
+}
+
+.tabs .tab-button[aria-selected=true],
+.tabs .tab-button[aria-selected=true] .tab-button-icon,
+.tabs .tab-button[aria-selected=true] .tab-button-text {
+  color: #f5a500 !important;
+}
+
+.tabs .tab-badge {
+  background-color: #b5121b !important;
+  color: #fff !important;
+  font-weight: 600;
+}
+
+.tabs .tab-highlight {
+  background: #f5a500 !important;
+}
+
+page-veiculo-menu .scroll-content,
+page-veiculo-menu .fixed-content {
+  background:
+    radial-gradient(ellipse at 10% 0%, rgba(30, 80, 180, 0.25), transparent 55%),
+    radial-gradient(ellipse at 100% 100%, rgba(181, 18, 27, 0.18), transparent 50%),
+    linear-gradient(180deg, #07142e 0%, #0b1d42 100%);
+}
+
+page-veiculo-menu ion-card,
+page-veiculo-menu ion-card.card-md,
+page-veiculo-menu ion-card.card-ios {
+  width: 100%;
+  max-width: 720px;
+  margin: 4px auto;
+  background: transparent;
+  box-shadow: none;
+  overflow: visible;
+}
+
+page-veiculo-menu ion-list,
+page-veiculo-menu .list-md,
+page-veiculo-menu .list-ios {
+  margin: 0;
+  background: transparent;
+}
+
+page-veiculo-menu ion-list .item,
+page-veiculo-menu ion-list .item-md,
+page-veiculo-menu ion-list .item-ios {
+  min-height: 60px;
+  margin-bottom: 10px;
+  padding-left: 14px;
+  color: #fff;
+  font-size: 1.02em;
+  font-weight: 500;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.09) !important;
+  border-radius: 14px;
+  transition: background-color 0.15s, border-color 0.15s, transform 0.1s;
+}
+
+page-veiculo-menu ion-list .item:hover {
+  background: rgba(255, 255, 255, 0.09);
+  border-color: rgba(245, 165, 0, 0.35) !important;
+}
+
+page-veiculo-menu ion-list .item.activated {
+  background: rgba(245, 165, 0, 0.16);
+  transform: scale(0.99);
+}
+
+page-veiculo-menu ion-list .item .item-inner {
+  border-bottom: 0 !important;
+  box-shadow: none !important;
+  padding-right: 14px;
+}
+
+page-veiculo-menu ion-list .item .item-inner::after {
+  content: "\203A";
+  font-size: 1.7em;
+  line-height: 1;
+  color: rgba(255, 255, 255, 0.35);
+}
+
+page-veiculo-menu ion-list .item .label {
+  margin: 0;
+  color: #fff;
+}
+
+page-veiculo-menu ion-list .item ion-icon[item-start] {
+  width: 40px;
+  height: 40px;
+  min-width: 40px;
+  margin: 0 16px 0 0 !important;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  font-size: 1.35em;
+  color: #f5a500;
+  background: rgba(245, 165, 0, 0.14);
+  border: 1px solid rgba(245, 165, 0, 0.28);
+}
+
+page-veiculo-menu ion-list .item ion-icon[item-start]::before {
+  font-size: 21px !important;
+}
+
+page-veiculo-menu ion-list .item ion-icon[item-start] + .item-inner {
+  margin-left: 0 !important;
+}
+
+page-veiculo-menu .button-effect {
+  display: none;
+}
+/* contraste do login: cartao claro com texto escuro */
+page-login .loginbox {
+  background: rgba(255, 255, 255, 0.82) !important;
+  border: 1px solid rgba(255, 255, 255, 0.7) !important;
+  -webkit-backdrop-filter: blur(6px) saturate(120%) !important;
+  backdrop-filter: blur(6px) saturate(120%) !important;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.4) !important;
+  color: #111827;
+}
+
+page-login .login-field.item,
+page-login .login-field.item-md {
+  border-bottom: 1.5px solid rgba(17, 24, 39, 0.35) !important;
+}
+
+page-login .login-field.input-has-focus {
+  border-bottom-color: #e2481a !important;
+}
+
+page-login .login-field ion-icon[item-start] {
+  color: #374151 !important;
+}
+
+page-login .login-field .text-input {
+  color: #111827 !important;
+  text-shadow: none !important;
+  font-weight: 500;
+}
+
+page-login .login-field .text-input::-webkit-input-placeholder {
+  color: #4b5563 !important;
+}
+
+page-login .login-field .text-input::placeholder {
+  color: #4b5563 !important;
+}
+
+page-login .login-field .text-input:-webkit-autofill {
+  -webkit-text-fill-color: #111827 !important;
+}
+
+page-login .login-keep ion-label {
+  color: #111827 !important;
+  text-shadow: none !important;
+  font-weight: 500;
+}
+
+page-login .login-keep .checkbox-md .checkbox-icon {
+  border-color: #4b5563 !important;
+}
+
+page-login .login-keep .checkbox-md .checkbox-checked {
+  border-color: #f5a500 !important;
+  background-color: #f5a500 !important;
+}
+/* ===== FIM TEMA HPS ===== */
