@@ -29156,23 +29156,21 @@ page-veiculo-menu ion-list .item ion-icon[item-start] + .item-inner {
 page-veiculo-menu .button-effect {
   display: none;
 }
-/* contraste do login: cartao claro com texto escuro */
-page-login .loginbox {
-  background: rgba(255, 255, 255, 0.82) !important;
-  border: 1px solid rgba(255, 255, 255, 0.7) !important;
-  -webkit-backdrop-filter: blur(6px) saturate(120%) !important;
-  backdrop-filter: blur(6px) saturate(120%) !important;
-  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.4) !important;
-  color: #111827;
-}
-
+/* contraste do login: cartao transparente, campos brancos com texto escuro */
 page-login .login-field.item,
 page-login .login-field.item-md {
-  border-bottom: 1.5px solid rgba(17, 24, 39, 0.35) !important;
+  background: rgba(255, 255, 255, 0.92) !important;
+  border: 1.5px solid transparent !important;
+  border-radius: 12px !important;
+  margin-top: 12px !important;
+  padding-left: 14px !important;
+  min-height: 52px !important;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25);
 }
 
 page-login .login-field.input-has-focus {
-  border-bottom-color: #e2481a !important;
+  border-color: #f5a500 !important;
+  box-shadow: 0 0 0 3px rgba(245, 165, 0, 0.3), 0 4px 14px rgba(0, 0, 0, 0.25);
 }
 
 page-login .login-field ion-icon[item-start] {
@@ -29195,6 +29193,23 @@ page-login .login-field .text-input::placeholder {
 
 page-login .login-field .text-input:-webkit-autofill {
   -webkit-text-fill-color: #111827 !important;
+  -webkit-box-shadow: 0 0 0 40px #fff inset !important;
+}
+
+page-login .login-keep.item,
+page-login .login-keep.item-md {
+  display: inline-flex !important;
+  width: auto !important;
+  min-height: 38px !important;
+  margin-top: 14px !important;
+  padding: 0 14px 0 10px !important;
+  background: rgba(255, 255, 255, 0.92) !important;
+  border-radius: 10px !important;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25);
+}
+
+page-login .login-keep .item-inner {
+  padding-right: 0 !important;
 }
 
 page-login .login-keep ion-label {
