@@ -373,6 +373,7 @@ var RastroPage = /** @class */ (function () {
         this.veiculo = this.navParams.get("veiculo");
         this.rastro = this.navParams.get("rastro");
         this.inspecoes = this.navParams.get("inspecao");
+        this.distanciaTexto = this.calcularDistancia(this.rastro);
         this.translateService.get(["WAIT", "DIRECTION", "DATETIME", "PLATE", "SPEED", "LOCATION"]).subscribe(function (values) {
             _this.waitString = values["WAIT"];
             _this.directionString = values["DIRECTION"];
@@ -507,6 +508,19 @@ var RastroPage = /** @class */ (function () {
             });
         });
     };
+    RastroPage.prototype.calcularDistancia = function (pontos) {
+        if (!pontos || pontos.length < 2) {
+            return null;
+        }
+        var total = 0;
+        for (var i = 1; i < pontos.length; i++) {
+            var d = this.veiculoService.distanciaMetros(Number(pontos[i - 1].latitude), Number(pontos[i - 1].longitude), Number(pontos[i].latitude), Number(pontos[i].longitude));
+            if (!isNaN(d)) {
+                total += d;
+            }
+        }
+        return (total / 1000).toLocaleString('pt-BR', { minimumFractionDigits: 3, maximumFractionDigits: 3 });
+    };
     RastroPage.prototype.getWindowsInfo = function (pontoSeta) {
         var dir = '';
         if (this.translateService.getBrowserLang() === 'pt' ||
@@ -639,7 +653,7 @@ var RastroPage = /** @class */ (function () {
     ], RastroPage.prototype, "mapElement", void 0);
     RastroPage = __decorate([
         Object(__WEBPACK_IMPORTED_MODULE_5__angular_core__["Component"])({
-            selector: "page-rastro",template:/*ion-inline-start:"C:\Users\User\Downloads\mfleet\mobileFleet-main\mobileFleet-main\src\pages\rastro\rastro.html"*/'<!--\n  Generated template for the RastroPage page.\n\n  See http://ionicframework.com/docs/components/#navigation for more info on\n  Ionic pages and navigation.\n-->\n<ion-header>\n\n  <ion-navbar>\n    <ion-title center text-cente>{{\'TRACK\' | translate}}</ion-title>\n    <ion-buttons end>\n      \n        <button ion-button outline [hidden]="inspecoes.length == 0" (click)="openInspection()">\n            Inspections\n        </button>\n        <button ion-button outline [hidden]="rastro.length == 0" (click)="openGrid()">\n          Grid\n        </button>\n    </ion-buttons>\n  </ion-navbar>\n\n</ion-header>\n\n\n<ion-content>\n    \n    <div #mapRastro id="mapRastro">\n        <ion-fab right bottom>\n            <button ion-fab mini color="light" (click)="changeLayer()">\n              <ion-img width="24" height="24" src="assets/icon/layer.png"></ion-img>\n            </button>\n        </ion-fab>\n    </div>\n</ion-content>\n'/*ion-inline-end:"C:\Users\User\Downloads\mfleet\mobileFleet-main\mobileFleet-main\src\pages\rastro\rastro.html"*/
+            selector: "page-rastro",template:/*ion-inline-start:"C:\Users\User\Downloads\mfleet\mobileFleet-main\mobileFleet-main\src\pages\rastro\rastro.html"*/'<!--\n  Generated template for the RastroPage page.\n\n  See http://ionicframework.com/docs/components/#navigation for more info on\n  Ionic pages and navigation.\n-->\n<ion-header>\n\n  <ion-navbar>\n    <ion-title center text-cente>{{\'TRACK\' | translate}}</ion-title>\n    <ion-buttons end>\n      \n        <button ion-button outline [hidden]="inspecoes.length == 0" (click)="openInspection()">\n            Inspections\n        </button>\n        <button ion-button outline [hidden]="rastro.length == 0" (click)="openGrid()">\n          Grid\n        </button>\n    </ion-buttons>\n  </ion-navbar>\n\n</ion-header>\n\n\n<ion-content>\n    <div class="rastro-distancia" *ngIf="distanciaTexto">{{ \'TRAVELED_DISTANCE\' | translate }}: <strong>{{ distanciaTexto }} km</strong></div>\n    <div #mapRastro id="mapRastro">\n        <ion-fab right bottom>\n            <button ion-fab mini color="light" (click)="changeLayer()">\n              <ion-img width="24" height="24" src="assets/icon/layer.png"></ion-img>\n            </button>\n        </ion-fab>\n    </div>\n</ion-content>\n'/*ion-inline-end:"C:\Users\User\Downloads\mfleet\mobileFleet-main\mobileFleet-main\src\pages\rastro\rastro.html"*/
         }),
         __metadata("design:paramtypes", [__WEBPACK_IMPORTED_MODULE_6_ionic_angular__["NavController"],
             __WEBPACK_IMPORTED_MODULE_6_ionic_angular__["NavParams"],
