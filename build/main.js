@@ -29,17 +29,6 @@ var __metadata = (this && this.__metadata) || function (k, v) {
     if (typeof Reflect === "object" && typeof Reflect.metadata === "function") return Reflect.metadata(k, v);
 };
 
-
-
-
-
-
-
-
-
-
-
-
 var VeiculoService = /** @class */ (function () {
     function VeiculoService(api, translateService, loadingCtrl, localNotifications, plt, http, backend) {
         var _this = this;
