@@ -4777,7 +4777,8 @@ ion-calendar-month-picker .month-picker.cal-color .month-packer-item.active butt
   color: #fff;
 }
 
-ion-calendar-week .toolbar-background-md, ion-calendar-week .toolbar-background-ios {
+ion-calendar-week .toolbar-background-md,
+ion-calendar-week .toolbar-background-ios {
   background: transparent;
 }
 
@@ -4861,7 +4862,8 @@ ion-calendar-week .week-title li {
   text-align: center;
 }
 
-ion-calendar-week .week-title li:nth-of-type(7n), ion-calendar-week .week-title li:nth-of-type(7n+1) {
+ion-calendar-week .week-title li:nth-of-type(7n),
+ion-calendar-week .week-title li:nth-of-type(7n+1) {
   width: 15%;
 }
 
@@ -4869,7 +4871,8 @@ ion-calendar-modal ion-select {
   max-width: unset;
 }
 
-ion-calendar-modal ion-select .select-icon > .select-icon-inner, ion-calendar-modal ion-select .select-text {
+ion-calendar-modal ion-select .select-icon>.select-icon-inner,
+ion-calendar-modal ion-select .select-text {
   color: #fff !important;
 }
 
@@ -4911,7 +4914,9 @@ ion-calendar .title {
   overflow: hidden;
 }
 
-ion-calendar .title .back, ion-calendar .title .forward, ion-calendar .title .switch-btn {
+ion-calendar .title .back,
+ion-calendar .title .forward,
+ion-calendar .title .switch-btn {
   display: block;
   position: relative;
   float: left;
@@ -4921,7 +4926,8 @@ ion-calendar .title .back, ion-calendar .title .forward, ion-calendar .title .sw
   font-size: 15px;
 }
 
-ion-calendar .title .back, ion-calendar .title .forward {
+ion-calendar .title .back,
+ion-calendar .title .forward {
   color: #757575;
 }
 
@@ -4948,7 +4954,8 @@ ion-calendar .title .switch-btn .arrow-dropdown {
   margin-left: 5px;
 }
 
-ion-calendar .days.between .days-btn.is-last, ion-calendar .days.between .days-btn.is-first {
+ion-calendar .days.between .days-btn.is-last,
+ion-calendar .days.between .days-btn.is-first {
   border-radius: 0;
 }
 
@@ -4974,7 +4981,9 @@ ion-calendar .title {
   overflow: hidden;
 }
 
-ion-calendar .title .back, ion-calendar .title .forward, ion-calendar .title .switch-btn {
+ion-calendar .title .back,
+ion-calendar .title .forward,
+ion-calendar .title .switch-btn {
   display: block;
   position: relative;
   float: left;
@@ -4984,7 +4993,8 @@ ion-calendar .title .back, ion-calendar .title .forward, ion-calendar .title .sw
   font-size: 15px;
 }
 
-ion-calendar .title .back, ion-calendar .title .forward {
+ion-calendar .title .back,
+ion-calendar .title .forward {
   color: #757575;
 }
 
@@ -5011,7 +5021,8 @@ ion-calendar .title .switch-btn .arrow-dropdown {
   margin-left: 5px;
 }
 
-ion-calendar .days.between .days-btn.is-last, ion-calendar .days.between .days-btn.is-first {
+ion-calendar .days.between .days-btn.is-last,
+ion-calendar .days.between .days-btn.is-first {
   border-radius: 0;
 }
 
@@ -5027,7 +5038,8 @@ ion-calendar-modal ion-select {
   max-width: unset;
 }
 
-ion-calendar-modal ion-select .select-icon > .select-icon-inner, ion-calendar-modal ion-select .select-text {
+ion-calendar-modal ion-select .select-icon>.select-icon-inner,
+ion-calendar-modal ion-select .select-text {
   color: #fff !important;
 }
 
@@ -5927,7 +5939,8 @@ ion-calendar-month .cal-color .between button.days-btn {
   transition-timing-function: ease-out;
 }
 
-ion-calendar-week .toolbar-background-md, ion-calendar-week .toolbar-background-ios {
+ion-calendar-week .toolbar-background-md,
+ion-calendar-week .toolbar-background-ios {
   background: transparent;
 }
 
@@ -6011,7 +6024,8 @@ ion-calendar-week .week-title li {
   text-align: center;
 }
 
-ion-calendar-week .week-title li:nth-of-type(7n), ion-calendar-week .week-title li:nth-of-type(7n+1) {
+ion-calendar-week .week-title li:nth-of-type(7n),
+ion-calendar-week .week-title li:nth-of-type(7n+1) {
   width: 15%;
 }
 
@@ -6121,8 +6135,8 @@ ion-action-sheet {
   top: 0;
   bottom: 0;
   margin: auto;
-  -webkit-transform: translate3d(0,  100%,  0);
-  transform: translate3d(0,  100%,  0);
+  -webkit-transform: translate3d(0, 100%, 0);
+  transform: translate3d(0, 100%, 0);
   position: absolute;
   z-index: 10;
   display: block;
@@ -7313,8 +7327,8 @@ ion-input :focus {
   right: 0;
   top: 0;
   bottom: 0;
-  -webkit-transform: translate3d(0,  -100%,  0) translateY(1px);
-  transform: translate3d(0,  -100%,  0) translateY(1px);
+  -webkit-transform: translate3d(0, -100%, 0) translateY(1px);
+  transform: translate3d(0, -100%, 0) translateY(1px);
   position: absolute;
   z-index: 99999;
   display: block;
@@ -7323,8 +7337,8 @@ ion-input :focus {
 }
 
 .click-block-active {
-  -webkit-transform: translate3d(0,  0,  0);
-  transform: translate3d(0,  0,  0);
+  -webkit-transform: translate3d(0, 0, 0);
+  transform: translate3d(0, 0, 0);
 }
 
 * {
@@ -7401,9 +7415,9 @@ h6 {
   margin-top: -0.3rem;
 }
 
-h1 + h2,
-h1 + h3,
-h2 + h3 {
+h1+h2,
+h1+h3,
+h2+h3 {
   margin-top: -0.3rem;
 }
 
@@ -7568,26 +7582,33 @@ ion-footer {
   [text-sm-center] {
     text-align: center !important;
   }
+
   [text-sm-justify] {
     text-align: justify !important;
   }
+
   [text-sm-start] {
     text-align: left;
     text-align: start !important;
   }
+
   [text-sm-end] {
     text-align: right;
     text-align: end !important;
   }
+
   [text-sm-left] {
     text-align: left !important;
   }
+
   [text-sm-right] {
     text-align: right !important;
   }
+
   [text-sm-nowrap] {
     white-space: nowrap !important;
   }
+
   [text-sm-wrap] {
     white-space: normal !important;
   }
@@ -7597,26 +7618,33 @@ ion-footer {
   [text-md-center] {
     text-align: center !important;
   }
+
   [text-md-justify] {
     text-align: justify !important;
   }
+
   [text-md-start] {
     text-align: left;
     text-align: start !important;
   }
+
   [text-md-end] {
     text-align: right;
     text-align: end !important;
   }
+
   [text-md-left] {
     text-align: left !important;
   }
+
   [text-md-right] {
     text-align: right !important;
   }
+
   [text-md-nowrap] {
     white-space: nowrap !important;
   }
+
   [text-md-wrap] {
     white-space: normal !important;
   }
@@ -7626,26 +7654,33 @@ ion-footer {
   [text-lg-center] {
     text-align: center !important;
   }
+
   [text-lg-justify] {
     text-align: justify !important;
   }
+
   [text-lg-start] {
     text-align: left;
     text-align: start !important;
   }
+
   [text-lg-end] {
     text-align: right;
     text-align: end !important;
   }
+
   [text-lg-left] {
     text-align: left !important;
   }
+
   [text-lg-right] {
     text-align: right !important;
   }
+
   [text-lg-nowrap] {
     white-space: nowrap !important;
   }
+
   [text-lg-wrap] {
     white-space: normal !important;
   }
@@ -7655,26 +7690,33 @@ ion-footer {
   [text-xl-center] {
     text-align: center !important;
   }
+
   [text-xl-justify] {
     text-align: justify !important;
   }
+
   [text-xl-start] {
     text-align: left;
     text-align: start !important;
   }
+
   [text-xl-end] {
     text-align: right;
     text-align: end !important;
   }
+
   [text-xl-left] {
     text-align: left !important;
   }
+
   [text-xl-right] {
     text-align: right !important;
   }
+
   [text-xl-nowrap] {
     white-space: nowrap !important;
   }
+
   [text-xl-wrap] {
     white-space: normal !important;
   }
@@ -7696,9 +7738,11 @@ ion-footer {
   [text-sm-uppercase] {
     text-transform: uppercase !important;
   }
+
   [text-sm-lowercase] {
     text-transform: lowercase !important;
   }
+
   [text-sm-capitalize] {
     text-transform: capitalize !important;
   }
@@ -7708,9 +7752,11 @@ ion-footer {
   [text-md-uppercase] {
     text-transform: uppercase !important;
   }
+
   [text-md-lowercase] {
     text-transform: lowercase !important;
   }
+
   [text-md-capitalize] {
     text-transform: capitalize !important;
   }
@@ -7720,9 +7766,11 @@ ion-footer {
   [text-lg-uppercase] {
     text-transform: uppercase !important;
   }
+
   [text-lg-lowercase] {
     text-transform: lowercase !important;
   }
+
   [text-lg-capitalize] {
     text-transform: capitalize !important;
   }
@@ -7732,9 +7780,11 @@ ion-footer {
   [text-xl-uppercase] {
     text-transform: uppercase !important;
   }
+
   [text-xl-lowercase] {
     text-transform: lowercase !important;
   }
+
   [text-xl-capitalize] {
     text-transform: capitalize !important;
   }
@@ -7760,12 +7810,15 @@ ion-footer {
   [float-sm-left] {
     float: left !important;
   }
+
   [float-sm-right] {
     float: right !important;
   }
+
   [float-sm-start] {
     float: left !important;
   }
+
   [float-sm-end] {
     float: right !important;
   }
@@ -7775,12 +7828,15 @@ ion-footer {
   [float-md-left] {
     float: left !important;
   }
+
   [float-md-right] {
     float: right !important;
   }
+
   [float-md-start] {
     float: left !important;
   }
+
   [float-md-end] {
     float: right !important;
   }
@@ -7790,12 +7846,15 @@ ion-footer {
   [float-lg-left] {
     float: left !important;
   }
+
   [float-lg-right] {
     float: right !important;
   }
+
   [float-lg-start] {
     float: left !important;
   }
+
   [float-lg-end] {
     float: right !important;
   }
@@ -7805,12 +7864,15 @@ ion-footer {
   [float-xl-left] {
     float: left !important;
   }
+
   [float-xl-right] {
     float: right !important;
   }
+
   [float-xl-start] {
     float: left !important;
   }
+
   [float-xl-end] {
     float: right !important;
   }
@@ -9072,9 +9134,9 @@ ion-card-content {
   margin-bottom: 0;
 }
 
-.card-ios > .item:last-child,
-.card-ios > .item:last-child .item-inner,
-.card-ios > .item-wrapper:last-child .item {
+.card-ios>.item:last-child,
+.card-ios>.item:last-child .item-inner,
+.card-ios>.item-wrapper:last-child .item {
   border-bottom: 0;
 }
 
@@ -9095,8 +9157,8 @@ ion-card-content {
   padding: 16px;
 }
 
-.card-header-ios + .card-content-ios,
-.card-ios .item + .card-content-ios {
+.card-header-ios+.card-content-ios,
+.card-ios .item+.card-content-ios {
   padding-top: 0;
 }
 
@@ -9140,7 +9202,7 @@ ion-card-content {
   color: #666;
 }
 
-.card-ios + ion-card {
+.card-ios+ion-card {
   margin-top: 0;
 }
 
@@ -9443,9 +9505,9 @@ ion-card-content {
   margin-bottom: 0;
 }
 
-.card-md > .item:last-child,
-.card-md > .item:last-child .item-inner,
-.card-md > .item-wrapper:last-child .item {
+.card-md>.item:last-child,
+.card-md>.item:last-child .item-inner,
+.card-md>.item-wrapper:last-child .item {
   border-bottom: 0;
 }
 
@@ -9465,8 +9527,8 @@ ion-card-content {
   padding: 16px;
 }
 
-.card-header-md + .card-content-md,
-.card-md .item + .card-content-md {
+.card-header-md+.card-content-md,
+.card-md .item+.card-content-md {
   padding-top: 0;
 }
 
@@ -9515,7 +9577,7 @@ ion-card-content {
   color: #222;
 }
 
-.card-md + ion-card {
+.card-md+ion-card {
   margin-top: 0;
 }
 
@@ -9848,9 +9910,9 @@ ion-card-content {
   margin-bottom: 0;
 }
 
-.card-wp > .item:last-child,
-.card-wp > .item:last-child .item-inner,
-.card-wp > .item-wrapper:last-child .item {
+.card-wp>.item:last-child,
+.card-wp>.item:last-child .item-inner,
+.card-wp>.item-wrapper:last-child .item {
   border-bottom: 0;
 }
 
@@ -9870,8 +9932,8 @@ ion-card-content {
   padding: 16px;
 }
 
-.card-header-wp + .card-content-wp,
-.card-wp .item + .card-content-wp {
+.card-header-wp+.card-content-wp,
+.card-wp .item+.card-content-wp {
   padding-top: 0;
 }
 
@@ -9920,7 +9982,7 @@ ion-card-content {
   color: #222;
 }
 
-.card-wp + ion-card {
+.card-wp+ion-card {
   margin-top: 0;
 }
 
@@ -10396,7 +10458,7 @@ ion-card-content {
   margin: 11px 10px 10px 0;
 }
 
-.checkbox-md + .item-inner ion-label {
+.checkbox-md+.item-inner ion-label {
   margin-left: 0;
 }
 
@@ -10498,7 +10560,7 @@ ion-card-content {
   margin: 11px 10px 10px 0;
 }
 
-.checkbox-wp + .item-inner ion-label {
+.checkbox-wp+.item-inner ion-label {
   margin-left: 0;
 }
 
@@ -10604,11 +10666,11 @@ ion-chip ion-avatar img {
   margin: 2px 0;
 }
 
-.chip-ios > ion-label {
+.chip-ios>ion-label {
   margin: 0 10px;
 }
 
-.chip-ios > ion-icon {
+.chip-ios>ion-icon {
   color: #fff;
   background-color: #488aff;
 }
@@ -10653,11 +10715,11 @@ ion-chip ion-avatar img {
   margin: 2px 0;
 }
 
-.chip-md > ion-label {
+.chip-md>ion-label {
   margin: 0 10px;
 }
 
-.chip-md > ion-icon {
+.chip-md>ion-icon {
   color: #fff;
   background-color: #488aff;
 }
@@ -10702,11 +10764,11 @@ ion-chip ion-avatar img {
   margin: 2px 0;
 }
 
-.chip-wp > ion-label {
+.chip-wp>ion-label {
   margin: 0 10px;
 }
 
-.chip-wp > ion-icon {
+.chip-wp>ion-icon {
   color: #fff;
   background-color: #488aff;
 }
@@ -10755,7 +10817,7 @@ ion-content {
   contain: layout size style;
 }
 
-.ion-page > ion-content {
+.ion-page>ion-content {
   position: absolute;
 }
 
@@ -10778,7 +10840,7 @@ a {
   contain: size style layout;
 }
 
-ion-content.js-scroll > .scroll-content {
+ion-content.js-scroll>.scroll-content {
   position: relative;
   min-height: 100%;
   overflow-x: initial;
@@ -10793,7 +10855,7 @@ ion-content.js-scroll > .scroll-content {
   touch-action: none;
 }
 
-ion-content.has-refresher > .scroll-content {
+ion-content.has-refresher>.scroll-content {
   background-color: inherit;
 }
 
@@ -10837,7 +10899,7 @@ ion-app [no-margin] .scroll-content {
   background-color: rgba(0, 0, 0, 0.12);
 }
 
-.ios .ion-page.show-page ~ .nav-decor {
+.ios .ion-page.show-page~.nav-decor {
   left: 0;
   top: 0;
   position: absolute;
@@ -11011,19 +11073,19 @@ ion-app.ios [margin-horizontal] .scroll-content {
   margin-right: 16px;
 }
 
-.content-ios:not([no-bounce]) > .scroll-content::before,
-.content-ios:not([no-bounce]) > .scroll-content::after {
+.content-ios:not([no-bounce])>.scroll-content::before,
+.content-ios:not([no-bounce])>.scroll-content::after {
   position: absolute;
   width: 1px;
   height: 1px;
   content: "";
 }
 
-.content-ios:not([no-bounce]) > .scroll-content::before {
+.content-ios:not([no-bounce])>.scroll-content::before {
   bottom: -1px;
 }
 
-.content-ios:not([no-bounce]) > .scroll-content::after {
+.content-ios:not([no-bounce])>.scroll-content::after {
   top: -1px;
 }
 
@@ -11441,8 +11503,8 @@ ion-datetime {
 }
 
 .item-datetime .datetime-wp ion-label[floating] {
-  -webkit-transform: translate3d(8px,  41px,  0);
-  transform: translate3d(8px,  41px,  0);
+  -webkit-transform: translate3d(8px, 41px, 0);
+  transform: translate3d(8px, 41px, 0);
 }
 
 .datetime-wp .datetime-placeholder {
@@ -11922,7 +11984,7 @@ ion-fab-list[side=right] {
   padding: 0;
 }
 
-.grid[no-padding] > .row > .col {
+.grid[no-padding]>.row>.col {
   padding: 0;
 }
 
@@ -13105,6 +13167,7 @@ ion-fab-list[side=right] {
     flex-grow: 1;
     max-width: 100%;
   }
+
   [col-sm-auto] {
     -webkit-box-flex: 0;
     -webkit-flex: 0 0 auto;
@@ -13112,6 +13175,7 @@ ion-fab-list[side=right] {
     flex: 0 0 auto;
     width: auto;
   }
+
   [col-sm-1] {
     -webkit-box-flex: 0;
     -webkit-flex: 0 0 8.33333%;
@@ -13120,6 +13184,7 @@ ion-fab-list[side=right] {
     width: 8.33333%;
     max-width: 8.33333%;
   }
+
   [col-sm-2] {
     -webkit-box-flex: 0;
     -webkit-flex: 0 0 16.66667%;
@@ -13128,6 +13193,7 @@ ion-fab-list[side=right] {
     width: 16.66667%;
     max-width: 16.66667%;
   }
+
   [col-sm-3] {
     -webkit-box-flex: 0;
     -webkit-flex: 0 0 25%;
@@ -13136,6 +13202,7 @@ ion-fab-list[side=right] {
     width: 25%;
     max-width: 25%;
   }
+
   [col-sm-4] {
     -webkit-box-flex: 0;
     -webkit-flex: 0 0 33.33333%;
@@ -13144,6 +13211,7 @@ ion-fab-list[side=right] {
     width: 33.33333%;
     max-width: 33.33333%;
   }
+
   [col-sm-5] {
     -webkit-box-flex: 0;
     -webkit-flex: 0 0 41.66667%;
@@ -13152,6 +13220,7 @@ ion-fab-list[side=right] {
     width: 41.66667%;
     max-width: 41.66667%;
   }
+
   [col-sm-6] {
     -webkit-box-flex: 0;
     -webkit-flex: 0 0 50%;
@@ -13160,6 +13229,7 @@ ion-fab-list[side=right] {
     width: 50%;
     max-width: 50%;
   }
+
   [col-sm-7] {
     -webkit-box-flex: 0;
     -webkit-flex: 0 0 58.33333%;
@@ -13168,6 +13238,7 @@ ion-fab-list[side=right] {
     width: 58.33333%;
     max-width: 58.33333%;
   }
+
   [col-sm-8] {
     -webkit-box-flex: 0;
     -webkit-flex: 0 0 66.66667%;
@@ -13176,6 +13247,7 @@ ion-fab-list[side=right] {
     width: 66.66667%;
     max-width: 66.66667%;
   }
+
   [col-sm-9] {
     -webkit-box-flex: 0;
     -webkit-flex: 0 0 75%;
@@ -13184,6 +13256,7 @@ ion-fab-list[side=right] {
     width: 75%;
     max-width: 75%;
   }
+
   [col-sm-10] {
     -webkit-box-flex: 0;
     -webkit-flex: 0 0 83.33333%;
@@ -13192,6 +13265,7 @@ ion-fab-list[side=right] {
     width: 83.33333%;
     max-width: 83.33333%;
   }
+
   [col-sm-11] {
     -webkit-box-flex: 0;
     -webkit-flex: 0 0 91.66667%;
@@ -13200,6 +13274,7 @@ ion-fab-list[side=right] {
     width: 91.66667%;
     max-width: 91.66667%;
   }
+
   [col-sm-12] {
     -webkit-box-flex: 0;
     -webkit-flex: 0 0 100%;
@@ -13208,117 +13283,155 @@ ion-fab-list[side=right] {
     width: 100%;
     max-width: 100%;
   }
+
   [pull-sm-0] {
     right: auto;
   }
+
   [pull-sm-1] {
     right: 8.33333%;
   }
+
   [pull-sm-2] {
     right: 16.66667%;
   }
+
   [pull-sm-3] {
     right: 25%;
   }
+
   [pull-sm-4] {
     right: 33.33333%;
   }
+
   [pull-sm-5] {
     right: 41.66667%;
   }
+
   [pull-sm-6] {
     right: 50%;
   }
+
   [pull-sm-7] {
     right: 58.33333%;
   }
+
   [pull-sm-8] {
     right: 66.66667%;
   }
+
   [pull-sm-9] {
     right: 75%;
   }
+
   [pull-sm-10] {
     right: 83.33333%;
   }
+
   [pull-sm-11] {
     right: 91.66667%;
   }
+
   [pull-sm-12] {
     right: 100%;
   }
+
   [push-sm-0] {
     left: auto;
   }
+
   [push-sm-1] {
     left: 8.33333%;
   }
+
   [push-sm-2] {
     left: 16.66667%;
   }
+
   [push-sm-3] {
     left: 25%;
   }
+
   [push-sm-4] {
     left: 33.33333%;
   }
+
   [push-sm-5] {
     left: 41.66667%;
   }
+
   [push-sm-6] {
     left: 50%;
   }
+
   [push-sm-7] {
     left: 58.33333%;
   }
+
   [push-sm-8] {
     left: 66.66667%;
   }
+
   [push-sm-9] {
     left: 75%;
   }
+
   [push-sm-10] {
     left: 83.33333%;
   }
+
   [push-sm-11] {
     left: 91.66667%;
   }
+
   [push-sm-12] {
     left: 100%;
   }
+
   [offset-sm-0] {
     margin-left: 0%;
   }
+
   [offset-sm-1] {
     margin-left: 8.33333%;
   }
+
   [offset-sm-2] {
     margin-left: 16.66667%;
   }
+
   [offset-sm-3] {
     margin-left: 25%;
   }
+
   [offset-sm-4] {
     margin-left: 33.33333%;
   }
+
   [offset-sm-5] {
     margin-left: 41.66667%;
   }
+
   [offset-sm-6] {
     margin-left: 50%;
   }
+
   [offset-sm-7] {
     margin-left: 58.33333%;
   }
+
   [offset-sm-8] {
     margin-left: 66.66667%;
   }
+
   [offset-sm-9] {
     margin-left: 75%;
   }
+
   [offset-sm-10] {
     margin-left: 83.33333%;
   }
+
   [offset-sm-11] {
     margin-left: 91.66667%;
   }
@@ -13699,6 +13812,7 @@ ion-fab-list[side=right] {
     flex-grow: 1;
     max-width: 100%;
   }
+
   [col-md-auto] {
     -webkit-box-flex: 0;
     -webkit-flex: 0 0 auto;
@@ -13706,6 +13820,7 @@ ion-fab-list[side=right] {
     flex: 0 0 auto;
     width: auto;
   }
+
   [col-md-1] {
     -webkit-box-flex: 0;
     -webkit-flex: 0 0 8.33333%;
@@ -13714,6 +13829,7 @@ ion-fab-list[side=right] {
     width: 8.33333%;
     max-width: 8.33333%;
   }
+
   [col-md-2] {
     -webkit-box-flex: 0;
     -webkit-flex: 0 0 16.66667%;
@@ -13722,6 +13838,7 @@ ion-fab-list[side=right] {
     width: 16.66667%;
     max-width: 16.66667%;
   }
+
   [col-md-3] {
     -webkit-box-flex: 0;
     -webkit-flex: 0 0 25%;
@@ -13730,6 +13847,7 @@ ion-fab-list[side=right] {
     width: 25%;
     max-width: 25%;
   }
+
   [col-md-4] {
     -webkit-box-flex: 0;
     -webkit-flex: 0 0 33.33333%;
@@ -13738,6 +13856,7 @@ ion-fab-list[side=right] {
     width: 33.33333%;
     max-width: 33.33333%;
   }
+
   [col-md-5] {
     -webkit-box-flex: 0;
     -webkit-flex: 0 0 41.66667%;
@@ -13746,6 +13865,7 @@ ion-fab-list[side=right] {
     width: 41.66667%;
     max-width: 41.66667%;
   }
+
   [col-md-6] {
     -webkit-box-flex: 0;
     -webkit-flex: 0 0 50%;
@@ -13754,6 +13874,7 @@ ion-fab-list[side=right] {
     width: 50%;
     max-width: 50%;
   }
+
   [col-md-7] {
     -webkit-box-flex: 0;
     -webkit-flex: 0 0 58.33333%;
@@ -13762,6 +13883,7 @@ ion-fab-list[side=right] {
     width: 58.33333%;
     max-width: 58.33333%;
   }
+
   [col-md-8] {
     -webkit-box-flex: 0;
     -webkit-flex: 0 0 66.66667%;
@@ -13770,6 +13892,7 @@ ion-fab-list[side=right] {
     width: 66.66667%;
     max-width: 66.66667%;
   }
+
   [col-md-9] {
     -webkit-box-flex: 0;
     -webkit-flex: 0 0 75%;
@@ -13778,6 +13901,7 @@ ion-fab-list[side=right] {
     width: 75%;
     max-width: 75%;
   }
+
   [col-md-10] {
     -webkit-box-flex: 0;
     -webkit-flex: 0 0 83.33333%;
@@ -13786,6 +13910,7 @@ ion-fab-list[side=right] {
     width: 83.33333%;
     max-width: 83.33333%;
   }
+
   [col-md-11] {
     -webkit-box-flex: 0;
     -webkit-flex: 0 0 91.66667%;
@@ -13794,6 +13919,7 @@ ion-fab-list[side=right] {
     width: 91.66667%;
     max-width: 91.66667%;
   }
+
   [col-md-12] {
     -webkit-box-flex: 0;
     -webkit-flex: 0 0 100%;
@@ -13802,117 +13928,155 @@ ion-fab-list[side=right] {
     width: 100%;
     max-width: 100%;
   }
+
   [pull-md-0] {
     right: auto;
   }
+
   [pull-md-1] {
     right: 8.33333%;
   }
+
   [pull-md-2] {
     right: 16.66667%;
   }
+
   [pull-md-3] {
     right: 25%;
   }
+
   [pull-md-4] {
     right: 33.33333%;
   }
+
   [pull-md-5] {
     right: 41.66667%;
   }
+
   [pull-md-6] {
     right: 50%;
   }
+
   [pull-md-7] {
     right: 58.33333%;
   }
+
   [pull-md-8] {
     right: 66.66667%;
   }
+
   [pull-md-9] {
     right: 75%;
   }
+
   [pull-md-10] {
     right: 83.33333%;
   }
+
   [pull-md-11] {
     right: 91.66667%;
   }
+
   [pull-md-12] {
     right: 100%;
   }
+
   [push-md-0] {
     left: auto;
   }
+
   [push-md-1] {
     left: 8.33333%;
   }
+
   [push-md-2] {
     left: 16.66667%;
   }
+
   [push-md-3] {
     left: 25%;
   }
+
   [push-md-4] {
     left: 33.33333%;
   }
+
   [push-md-5] {
     left: 41.66667%;
   }
+
   [push-md-6] {
     left: 50%;
   }
+
   [push-md-7] {
     left: 58.33333%;
   }
+
   [push-md-8] {
     left: 66.66667%;
   }
+
   [push-md-9] {
     left: 75%;
   }
+
   [push-md-10] {
     left: 83.33333%;
   }
+
   [push-md-11] {
     left: 91.66667%;
   }
+
   [push-md-12] {
     left: 100%;
   }
+
   [offset-md-0] {
     margin-left: 0%;
   }
+
   [offset-md-1] {
     margin-left: 8.33333%;
   }
+
   [offset-md-2] {
     margin-left: 16.66667%;
   }
+
   [offset-md-3] {
     margin-left: 25%;
   }
+
   [offset-md-4] {
     margin-left: 33.33333%;
   }
+
   [offset-md-5] {
     margin-left: 41.66667%;
   }
+
   [offset-md-6] {
     margin-left: 50%;
   }
+
   [offset-md-7] {
     margin-left: 58.33333%;
   }
+
   [offset-md-8] {
     margin-left: 66.66667%;
   }
+
   [offset-md-9] {
     margin-left: 75%;
   }
+
   [offset-md-10] {
     margin-left: 83.33333%;
   }
+
   [offset-md-11] {
     margin-left: 91.66667%;
   }
@@ -14293,6 +14457,7 @@ ion-fab-list[side=right] {
     flex-grow: 1;
     max-width: 100%;
   }
+
   [col-lg-auto] {
     -webkit-box-flex: 0;
     -webkit-flex: 0 0 auto;
@@ -14300,6 +14465,7 @@ ion-fab-list[side=right] {
     flex: 0 0 auto;
     width: auto;
   }
+
   [col-lg-1] {
     -webkit-box-flex: 0;
     -webkit-flex: 0 0 8.33333%;
@@ -14308,6 +14474,7 @@ ion-fab-list[side=right] {
     width: 8.33333%;
     max-width: 8.33333%;
   }
+
   [col-lg-2] {
     -webkit-box-flex: 0;
     -webkit-flex: 0 0 16.66667%;
@@ -14316,6 +14483,7 @@ ion-fab-list[side=right] {
     width: 16.66667%;
     max-width: 16.66667%;
   }
+
   [col-lg-3] {
     -webkit-box-flex: 0;
     -webkit-flex: 0 0 25%;
@@ -14324,6 +14492,7 @@ ion-fab-list[side=right] {
     width: 25%;
     max-width: 25%;
   }
+
   [col-lg-4] {
     -webkit-box-flex: 0;
     -webkit-flex: 0 0 33.33333%;
@@ -14332,6 +14501,7 @@ ion-fab-list[side=right] {
     width: 33.33333%;
     max-width: 33.33333%;
   }
+
   [col-lg-5] {
     -webkit-box-flex: 0;
     -webkit-flex: 0 0 41.66667%;
@@ -14340,6 +14510,7 @@ ion-fab-list[side=right] {
     width: 41.66667%;
     max-width: 41.66667%;
   }
+
   [col-lg-6] {
     -webkit-box-flex: 0;
     -webkit-flex: 0 0 50%;
@@ -14348,6 +14519,7 @@ ion-fab-list[side=right] {
     width: 50%;
     max-width: 50%;
   }
+
   [col-lg-7] {
     -webkit-box-flex: 0;
     -webkit-flex: 0 0 58.33333%;
@@ -14356,6 +14528,7 @@ ion-fab-list[side=right] {
     width: 58.33333%;
     max-width: 58.33333%;
   }
+
   [col-lg-8] {
     -webkit-box-flex: 0;
     -webkit-flex: 0 0 66.66667%;
@@ -14364,6 +14537,7 @@ ion-fab-list[side=right] {
     width: 66.66667%;
     max-width: 66.66667%;
   }
+
   [col-lg-9] {
     -webkit-box-flex: 0;
     -webkit-flex: 0 0 75%;
@@ -14372,6 +14546,7 @@ ion-fab-list[side=right] {
     width: 75%;
     max-width: 75%;
   }
+
   [col-lg-10] {
     -webkit-box-flex: 0;
     -webkit-flex: 0 0 83.33333%;
@@ -14380,6 +14555,7 @@ ion-fab-list[side=right] {
     width: 83.33333%;
     max-width: 83.33333%;
   }
+
   [col-lg-11] {
     -webkit-box-flex: 0;
     -webkit-flex: 0 0 91.66667%;
@@ -14388,6 +14564,7 @@ ion-fab-list[side=right] {
     width: 91.66667%;
     max-width: 91.66667%;
   }
+
   [col-lg-12] {
     -webkit-box-flex: 0;
     -webkit-flex: 0 0 100%;
@@ -14396,117 +14573,155 @@ ion-fab-list[side=right] {
     width: 100%;
     max-width: 100%;
   }
+
   [pull-lg-0] {
     right: auto;
   }
+
   [pull-lg-1] {
     right: 8.33333%;
   }
+
   [pull-lg-2] {
     right: 16.66667%;
   }
+
   [pull-lg-3] {
     right: 25%;
   }
+
   [pull-lg-4] {
     right: 33.33333%;
   }
+
   [pull-lg-5] {
     right: 41.66667%;
   }
+
   [pull-lg-6] {
     right: 50%;
   }
+
   [pull-lg-7] {
     right: 58.33333%;
   }
+
   [pull-lg-8] {
     right: 66.66667%;
   }
+
   [pull-lg-9] {
     right: 75%;
   }
+
   [pull-lg-10] {
     right: 83.33333%;
   }
+
   [pull-lg-11] {
     right: 91.66667%;
   }
+
   [pull-lg-12] {
     right: 100%;
   }
+
   [push-lg-0] {
     left: auto;
   }
+
   [push-lg-1] {
     left: 8.33333%;
   }
+
   [push-lg-2] {
     left: 16.66667%;
   }
+
   [push-lg-3] {
     left: 25%;
   }
+
   [push-lg-4] {
     left: 33.33333%;
   }
+
   [push-lg-5] {
     left: 41.66667%;
   }
+
   [push-lg-6] {
     left: 50%;
   }
+
   [push-lg-7] {
     left: 58.33333%;
   }
+
   [push-lg-8] {
     left: 66.66667%;
   }
+
   [push-lg-9] {
     left: 75%;
   }
+
   [push-lg-10] {
     left: 83.33333%;
   }
+
   [push-lg-11] {
     left: 91.66667%;
   }
+
   [push-lg-12] {
     left: 100%;
   }
+
   [offset-lg-0] {
     margin-left: 0%;
   }
+
   [offset-lg-1] {
     margin-left: 8.33333%;
   }
+
   [offset-lg-2] {
     margin-left: 16.66667%;
   }
+
   [offset-lg-3] {
     margin-left: 25%;
   }
+
   [offset-lg-4] {
     margin-left: 33.33333%;
   }
+
   [offset-lg-5] {
     margin-left: 41.66667%;
   }
+
   [offset-lg-6] {
     margin-left: 50%;
   }
+
   [offset-lg-7] {
     margin-left: 58.33333%;
   }
+
   [offset-lg-8] {
     margin-left: 66.66667%;
   }
+
   [offset-lg-9] {
     margin-left: 75%;
   }
+
   [offset-lg-10] {
     margin-left: 83.33333%;
   }
+
   [offset-lg-11] {
     margin-left: 91.66667%;
   }
@@ -14887,6 +15102,7 @@ ion-fab-list[side=right] {
     flex-grow: 1;
     max-width: 100%;
   }
+
   [col-xl-auto] {
     -webkit-box-flex: 0;
     -webkit-flex: 0 0 auto;
@@ -14894,6 +15110,7 @@ ion-fab-list[side=right] {
     flex: 0 0 auto;
     width: auto;
   }
+
   [col-xl-1] {
     -webkit-box-flex: 0;
     -webkit-flex: 0 0 8.33333%;
@@ -14902,6 +15119,7 @@ ion-fab-list[side=right] {
     width: 8.33333%;
     max-width: 8.33333%;
   }
+
   [col-xl-2] {
     -webkit-box-flex: 0;
     -webkit-flex: 0 0 16.66667%;
@@ -14910,6 +15128,7 @@ ion-fab-list[side=right] {
     width: 16.66667%;
     max-width: 16.66667%;
   }
+
   [col-xl-3] {
     -webkit-box-flex: 0;
     -webkit-flex: 0 0 25%;
@@ -14918,6 +15137,7 @@ ion-fab-list[side=right] {
     width: 25%;
     max-width: 25%;
   }
+
   [col-xl-4] {
     -webkit-box-flex: 0;
     -webkit-flex: 0 0 33.33333%;
@@ -14926,6 +15146,7 @@ ion-fab-list[side=right] {
     width: 33.33333%;
     max-width: 33.33333%;
   }
+
   [col-xl-5] {
     -webkit-box-flex: 0;
     -webkit-flex: 0 0 41.66667%;
@@ -14934,6 +15155,7 @@ ion-fab-list[side=right] {
     width: 41.66667%;
     max-width: 41.66667%;
   }
+
   [col-xl-6] {
     -webkit-box-flex: 0;
     -webkit-flex: 0 0 50%;
@@ -14942,6 +15164,7 @@ ion-fab-list[side=right] {
     width: 50%;
     max-width: 50%;
   }
+
   [col-xl-7] {
     -webkit-box-flex: 0;
     -webkit-flex: 0 0 58.33333%;
@@ -14950,6 +15173,7 @@ ion-fab-list[side=right] {
     width: 58.33333%;
     max-width: 58.33333%;
   }
+
   [col-xl-8] {
     -webkit-box-flex: 0;
     -webkit-flex: 0 0 66.66667%;
@@ -14958,6 +15182,7 @@ ion-fab-list[side=right] {
     width: 66.66667%;
     max-width: 66.66667%;
   }
+
   [col-xl-9] {
     -webkit-box-flex: 0;
     -webkit-flex: 0 0 75%;
@@ -14966,6 +15191,7 @@ ion-fab-list[side=right] {
     width: 75%;
     max-width: 75%;
   }
+
   [col-xl-10] {
     -webkit-box-flex: 0;
     -webkit-flex: 0 0 83.33333%;
@@ -14974,6 +15200,7 @@ ion-fab-list[side=right] {
     width: 83.33333%;
     max-width: 83.33333%;
   }
+
   [col-xl-11] {
     -webkit-box-flex: 0;
     -webkit-flex: 0 0 91.66667%;
@@ -14982,6 +15209,7 @@ ion-fab-list[side=right] {
     width: 91.66667%;
     max-width: 91.66667%;
   }
+
   [col-xl-12] {
     -webkit-box-flex: 0;
     -webkit-flex: 0 0 100%;
@@ -14990,117 +15218,155 @@ ion-fab-list[side=right] {
     width: 100%;
     max-width: 100%;
   }
+
   [pull-xl-0] {
     right: auto;
   }
+
   [pull-xl-1] {
     right: 8.33333%;
   }
+
   [pull-xl-2] {
     right: 16.66667%;
   }
+
   [pull-xl-3] {
     right: 25%;
   }
+
   [pull-xl-4] {
     right: 33.33333%;
   }
+
   [pull-xl-5] {
     right: 41.66667%;
   }
+
   [pull-xl-6] {
     right: 50%;
   }
+
   [pull-xl-7] {
     right: 58.33333%;
   }
+
   [pull-xl-8] {
     right: 66.66667%;
   }
+
   [pull-xl-9] {
     right: 75%;
   }
+
   [pull-xl-10] {
     right: 83.33333%;
   }
+
   [pull-xl-11] {
     right: 91.66667%;
   }
+
   [pull-xl-12] {
     right: 100%;
   }
+
   [push-xl-0] {
     left: auto;
   }
+
   [push-xl-1] {
     left: 8.33333%;
   }
+
   [push-xl-2] {
     left: 16.66667%;
   }
+
   [push-xl-3] {
     left: 25%;
   }
+
   [push-xl-4] {
     left: 33.33333%;
   }
+
   [push-xl-5] {
     left: 41.66667%;
   }
+
   [push-xl-6] {
     left: 50%;
   }
+
   [push-xl-7] {
     left: 58.33333%;
   }
+
   [push-xl-8] {
     left: 66.66667%;
   }
+
   [push-xl-9] {
     left: 75%;
   }
+
   [push-xl-10] {
     left: 83.33333%;
   }
+
   [push-xl-11] {
     left: 91.66667%;
   }
+
   [push-xl-12] {
     left: 100%;
   }
+
   [offset-xl-0] {
     margin-left: 0%;
   }
+
   [offset-xl-1] {
     margin-left: 8.33333%;
   }
+
   [offset-xl-2] {
     margin-left: 16.66667%;
   }
+
   [offset-xl-3] {
     margin-left: 25%;
   }
+
   [offset-xl-4] {
     margin-left: 33.33333%;
   }
+
   [offset-xl-5] {
     margin-left: 41.66667%;
   }
+
   [offset-xl-6] {
     margin-left: 50%;
   }
+
   [offset-xl-7] {
     margin-left: 58.33333%;
   }
+
   [offset-xl-8] {
     margin-left: 66.66667%;
   }
+
   [offset-xl-9] {
     margin-left: 75%;
   }
+
   [offset-xl-10] {
     margin-left: 83.33333%;
   }
+
   [offset-xl-11] {
     margin-left: 91.66667%;
   }
@@ -15391,8 +15657,8 @@ input.text-input:-webkit-autofill {
   width: calc(100% - 8px);
 }
 
-.item-ios.item-label-stacked .label-ios + .input + .cloned-input,
-.item-ios.item-label-floating .label-ios + .input + .cloned-input {
+.item-ios.item-label-stacked .label-ios+.input+.cloned-input,
+.item-ios.item-label-floating .label-ios+.input+.cloned-input {
   margin-left: 0;
 }
 
@@ -15704,32 +15970,32 @@ ion-input.item {
   align-items: flex-start;
 }
 
-.item > ion-icon[small]:first-child,
-.item-inner > ion-icon[small]:first-child {
+.item>ion-icon[small]:first-child,
+.item-inner>ion-icon[small]:first-child {
   min-width: 18px;
 }
 
-.item > ion-icon:first-child,
-.item-inner > ion-icon:first-child {
+.item>ion-icon:first-child,
+.item-inner>ion-icon:first-child {
   text-align: center;
   min-width: 24px;
 }
 
-.item > ion-icon,
-.item-inner > ion-icon {
+.item>ion-icon,
+.item-inner>ion-icon {
   min-height: 2.8rem;
   font-size: 2.8rem;
   line-height: 1;
 }
 
-.item > ion-icon[large],
-.item-inner > ion-icon[large] {
+.item>ion-icon[large],
+.item-inner>ion-icon[large] {
   min-height: 3.2rem;
   font-size: 3.2rem;
 }
 
-.item > ion-icon[small],
-.item-inner > ion-icon[small] {
+.item>ion-icon[small],
+.item-inner>ion-icon[small] {
   min-height: 1.8rem;
   font-size: 1.8rem;
 }
@@ -15756,8 +16022,8 @@ ion-thumbnail img {
 }
 
 ion-reorder {
-  -webkit-transform: translate3d(300%,  0,  0);
-  transform: translate3d(300%,  0,  0);
+  -webkit-transform: translate3d(300%, 0, 0);
+  transform: translate3d(300%, 0, 0);
   display: none;
   -webkit-box-flex: 1;
   -webkit-flex: 1;
@@ -15785,8 +16051,8 @@ ion-reorder {
 }
 
 .reorder-side-start ion-reorder {
-  -webkit-transform: translate3d(-300%,  0,  0);
-  transform: translate3d(-300%,  0,  0);
+  -webkit-transform: translate3d(-300%, 0, 0);
+  transform: translate3d(-300%, 0, 0);
   -webkit-box-ordinal-group: 0;
   -webkit-order: -1;
   -ms-flex-order: -1;
@@ -15805,8 +16071,8 @@ ion-reorder ion-icon {
 }
 
 .reorder-visible ion-reorder {
-  -webkit-transform: translate3d(0,  0,  0);
-  transform: translate3d(0,  0,  0);
+  -webkit-transform: translate3d(0, 0, 0);
+  transform: translate3d(0, 0, 0);
 }
 
 .reorder-list-active .item,
@@ -16340,10 +16606,10 @@ ion-item-group .item-wrapper:last-child .item-ios .item-inner {
   padding: 0 1px;
 }
 
-.item-md ion-icon[item-left] + .item-inner,
-.item-md ion-icon[item-left] + .item-input,
-.item-md ion-icon[item-start] + .item-inner,
-.item-md ion-icon[item-start] + .item-input {
+.item-md ion-icon[item-left]+.item-inner,
+.item-md ion-icon[item-left]+.item-input,
+.item-md ion-icon[item-start]+.item-inner,
+.item-md ion-icon[item-start]+.item-input {
   margin-left: 24px;
 }
 
@@ -16600,10 +16866,10 @@ ion-item-group .item-md .item-wrapper:last-child .item-inner {
   line-height: 1.5;
 }
 
-.item-wp ion-icon[item-left] + .item-inner,
-.item-wp ion-icon[item-left] + .item-input,
-.item-wp ion-icon[item-start] + .item-inner,
-.item-wp ion-icon[item-start] + .item-input {
+.item-wp ion-icon[item-left]+.item-inner,
+.item-wp ion-icon[item-left]+.item-input,
+.item-wp ion-icon[item-start]+.item-inner,
+.item-wp ion-icon[item-start]+.item-input {
   margin-left: 8px;
 }
 
@@ -16832,9 +17098,9 @@ ion-label[floating] {
   margin: 11px 8px 11px 0;
 }
 
-.label-ios + ion-input .text-input,
-.label-ios + ion-textarea .text-input,
-.label-ios + .input + .cloned-input {
+.label-ios+ion-input .text-input,
+.label-ios+ion-textarea .text-input,
+.label-ios+.input+.cloned-input {
   margin-left: 16px;
   width: calc(100% - (16px / 2) - 16px);
 }
@@ -16846,8 +17112,8 @@ ion-label[floating] {
 
 .label-ios[floating] {
   margin-bottom: 0;
-  -webkit-transform: translate3d(0,  27px,  0);
-  transform: translate3d(0,  27px,  0);
+  -webkit-transform: translate3d(0, 27px, 0);
+  transform: translate3d(0, 27px, 0);
   -webkit-transform-origin: left top;
   transform-origin: left top;
   -webkit-transition: -webkit-transform 150ms ease-in-out;
@@ -16860,8 +17126,8 @@ ion-label[floating] {
 .input-has-focus .label-ios[floating],
 .item-input-has-value .label-ios[floating],
 .input-has-value .label-ios[floating] {
-  -webkit-transform: translate3d(0,  0,  0) scale(0.8);
-  transform: translate3d(0,  0,  0) scale(0.8);
+  -webkit-transform: translate3d(0, 0, 0) scale(0.8);
+  transform: translate3d(0, 0, 0) scale(0.8);
 }
 
 .item-ios.item-label-stacked [item-right],
@@ -16927,8 +17193,8 @@ ion-label[floating] {
 }
 
 .label-md[floating] {
-  -webkit-transform: translate3d(0,  27px,  0);
-  transform: translate3d(0,  27px,  0);
+  -webkit-transform: translate3d(0, 27px, 0);
+  transform: translate3d(0, 27px, 0);
   -webkit-transform-origin: left top;
   transform-origin: left top;
   -webkit-transition: -webkit-transform 150ms ease-in-out;
@@ -16954,8 +17220,8 @@ ion-label[floating] {
 .input-has-focus .label-md[floating],
 .item-input-has-value .label-md[floating],
 .input-has-value .label-md[floating] {
-  -webkit-transform: translate3d(0,  0,  0) scale(0.8);
-  transform: translate3d(0,  0,  0) scale(0.8);
+  -webkit-transform: translate3d(0, 0, 0) scale(0.8);
+  transform: translate3d(0, 0, 0) scale(0.8);
 }
 
 .item-md.item-label-stacked [item-right],
@@ -17016,8 +17282,8 @@ ion-label[floating] {
 }
 
 .label-wp[floating] {
-  -webkit-transform: translate3d(8px,  34px,  0);
-  transform: translate3d(8px,  34px,  0);
+  -webkit-transform: translate3d(8px, 34px, 0);
+  transform: translate3d(8px, 34px, 0);
   -webkit-transform-origin: left top;
   transform-origin: left top;
 }
@@ -17039,8 +17305,8 @@ ion-label[floating] {
 .input-has-focus .label-wp[floating],
 .item-input-has-value .label-wp[floating],
 .input-has-value .label-wp[floating] {
-  -webkit-transform: translate3d(0,  0,  0) scale(0.8);
-  transform: translate3d(0,  0,  0) scale(0.8);
+  -webkit-transform: translate3d(0, 0, 0) scale(0.8);
+  transform: translate3d(0, 0, 0) scale(0.8);
 }
 
 .item-wp.item-label-stacked [item-right],
@@ -17123,17 +17389,17 @@ ion-list[inset] {
   margin: -1px 0 32px;
 }
 
-.list-ios > .item-block:first-child {
+.list-ios>.item-block:first-child {
   border-top: 0.55px solid #c8c7cc;
 }
 
-.list-ios > .item-block:last-child,
-.list-ios > .item-wrapper:last-child .item-block {
+.list-ios>.item-block:last-child,
+.list-ios>.item-wrapper:last-child .item-block {
   border-bottom: 0.55px solid #c8c7cc;
 }
 
-.list-ios > .item-block:last-child .item-inner,
-.list-ios > .item-wrapper:last-child .item-block .item-inner {
+.list-ios>.item-block:last-child .item-inner,
+.list-ios>.item-wrapper:last-child .item-block .item-inner {
   border-bottom: 0;
 }
 
@@ -17172,7 +17438,7 @@ ion-list[inset] {
   margin: 0 auto;
 }
 
-.list-ios:not([inset]) + .list-ios:not([inset]) ion-list-header {
+.list-ios:not([inset])+.list-ios:not([inset]) ion-list-header {
   margin-top: -10px;
   padding-top: 0;
 }
@@ -17194,17 +17460,17 @@ ion-list[inset] {
   border-bottom: 0;
 }
 
-.list-ios[inset] > .item:first-child,
-.list-ios[inset] > .item-wrapper:first-child .item {
+.list-ios[inset]>.item:first-child,
+.list-ios[inset]>.item-wrapper:first-child .item {
   border-top: 0;
 }
 
-.list-ios[inset] > .item:last-child,
-.list-ios[inset] > .item-wrapper:last-child .item {
+.list-ios[inset]>.item:last-child,
+.list-ios[inset]>.item-wrapper:last-child .item {
   border-bottom: 0;
 }
 
-.list-ios[inset] + ion-list[inset] {
+.list-ios[inset]+ion-list[inset] {
   margin-top: 0;
 }
 
@@ -17268,14 +17534,14 @@ ion-list[inset] {
   border-bottom: 1px solid #dedede;
 }
 
-.list-md > .item-block:last-child ion-label,
-.list-md > .item-block:last-child .item-inner,
-.list-md > .item-wrapper:last-child ion-label,
-.list-md > .item-wrapper:last-child .item-inner {
+.list-md>.item-block:last-child ion-label,
+.list-md>.item-block:last-child .item-inner,
+.list-md>.item-wrapper:last-child ion-label,
+.list-md>.item-wrapper:last-child .item-inner {
   border-bottom: 0;
 }
 
-.list-md > ion-input:last-child::after {
+.list-md>ion-input:last-child::after {
   left: 0;
 }
 
@@ -17311,7 +17577,7 @@ ion-list[inset] {
   border-width: 0;
 }
 
-.list-md + ion-list ion-list-header {
+.list-md+ion-list ion-list-header {
   margin-top: -16px;
 }
 
@@ -17337,7 +17603,7 @@ ion-list[inset] {
   padding-right: 0;
 }
 
-.list-md[inset] + ion-list[inset] {
+.list-md[inset]+ion-list[inset] {
   margin-top: 0;
 }
 
@@ -17397,24 +17663,24 @@ ion-list[inset] {
   border-bottom: 1px solid transparent;
 }
 
-.list-wp > .item-block:first-child,
-.list-wp > .item-wrapper:first-child .item-block {
+.list-wp>.item-block:first-child,
+.list-wp>.item-wrapper:first-child .item-block {
   border-top: 1px solid transparent;
 }
 
-.list-wp > .item-block:last-child,
-.list-wp > .item-wrapper:last-child .item-block {
+.list-wp>.item-block:last-child,
+.list-wp>.item-wrapper:last-child .item-block {
   border-bottom: 1px solid transparent;
 }
 
-.list-wp > .item-block:last-child ion-label,
-.list-wp > .item-block:last-child .item-inner,
-.list-wp > .item-wrapper:last-child ion-label,
-.list-wp > .item-wrapper:last-child .item-inner {
+.list-wp>.item-block:last-child ion-label,
+.list-wp>.item-block:last-child .item-inner,
+.list-wp>.item-wrapper:last-child ion-label,
+.list-wp>.item-wrapper:last-child .item-inner {
   border-bottom: 0;
 }
 
-.list-wp > ion-input:last-child::after {
+.list-wp>ion-input:last-child::after {
   left: 0;
 }
 
@@ -17446,7 +17712,7 @@ ion-list[inset] {
   border-width: 0;
 }
 
-.list-wp + ion-list ion-list-header {
+.list-wp+ion-list ion-list-header {
   margin-top: -16px;
   padding-top: 0;
 }
@@ -17473,7 +17739,7 @@ ion-list[inset] {
   padding-right: 0;
 }
 
-.list-wp[inset] + ion-list[inset] {
+.list-wp[inset]+ion-list[inset] {
   margin-top: 0;
 }
 
@@ -17566,7 +17832,7 @@ ion-loading {
   font-weight: bold;
 }
 
-.loading-ios .loading-spinner + .loading-content {
+.loading-ios .loading-spinner+.loading-content {
   margin-left: 16px;
 }
 
@@ -17602,7 +17868,7 @@ ion-loading {
   padding: 24px;
 }
 
-.loading-md .loading-spinner + .loading-content {
+.loading-md .loading-spinner+.loading-content {
   margin-left: 16px;
 }
 
@@ -17636,7 +17902,7 @@ ion-loading {
   padding: 20px;
 }
 
-.loading-wp .loading-spinner + .loading-content {
+.loading-wp .loading-spinner+.loading-content {
   margin-left: 16px;
 }
 
@@ -17680,8 +17946,8 @@ ion-menu.show-menu {
   right: auto;
   top: 0;
   bottom: 0;
-  -webkit-transform: translate3d(-9999px,  0,  0);
-  transform: translate3d(-9999px,  0,  0);
+  -webkit-transform: translate3d(-9999px, 0, 0);
+  transform: translate3d(-9999px, 0, 0);
   position: absolute;
   display: block;
   width: 304px;
@@ -17689,23 +17955,23 @@ ion-menu.show-menu {
   contain: strict;
 }
 
-.menu-inner > ion-header,
-.menu-inner > ion-content,
-.menu-inner > ion-footer {
+.menu-inner>ion-header,
+.menu-inner>ion-content,
+.menu-inner>ion-footer {
   position: absolute;
 }
 
-ion-menu[side=left] > .menu-inner {
+ion-menu[side=left]>.menu-inner {
   right: auto;
   left: 0;
 }
 
-ion-menu[side=right] > .menu-inner {
+ion-menu[side=right]>.menu-inner {
   right: 0;
   left: auto;
 }
 
-ion-menu[side=end] > .menu-inner {
+ion-menu[side=end]>.menu-inner {
   left: auto;
   right: 0;
 }
@@ -17717,8 +17983,8 @@ ion-menu ion-backdrop {
 }
 
 .menu-content {
-  -webkit-transform: translate3d(0,  0,  0);
-  transform: translate3d(0,  0,  0);
+  -webkit-transform: translate3d(0, 0, 0);
+  transform: translate3d(0, 0, 0);
 }
 
 .menu-content-open {
@@ -17744,8 +18010,8 @@ ion-menu[type=reveal] {
 }
 
 ion-menu[type=reveal].show-menu .menu-inner {
-  -webkit-transform: translate3d(0,  0,  0);
-  transform: translate3d(0,  0,  0);
+  -webkit-transform: translate3d(0, 0, 0);
+  transform: translate3d(0, 0, 0);
 }
 
 ion-menu[type=overlay] {
@@ -17841,8 +18107,8 @@ ion-modal {
 }
 
 .ios .modal-wrapper {
-  -webkit-transform: translate3d(0,  100%,  0);
-  transform: translate3d(0,  100%,  0);
+  -webkit-transform: translate3d(0, 100%, 0);
+  transform: translate3d(0, 100%, 0);
 }
 
 @media only screen and (min-width: 768px) and (min-height: 600px) {
@@ -17853,8 +18119,8 @@ ion-modal {
 }
 
 .md .modal-wrapper {
-  -webkit-transform: translate3d(0,  40px,  0);
-  transform: translate3d(0,  40px,  0);
+  -webkit-transform: translate3d(0, 40px, 0);
+  transform: translate3d(0, 40px, 0);
   opacity: .01;
 }
 
@@ -17868,8 +18134,8 @@ ion-modal {
 }
 
 .wp .modal-wrapper {
-  -webkit-transform: translate3d(0,  40px,  0);
-  transform: translate3d(0,  40px,  0);
+  -webkit-transform: translate3d(0, 40px, 0);
+  transform: translate3d(0, 40px, 0);
   opacity: .01;
 }
 
@@ -17967,8 +18233,8 @@ ion-picker-cmp {
   right: 0;
   bottom: 0;
   margin: auto;
-  -webkit-transform: translate3d(0,  100%,  0);
-  transform: translate3d(0,  100%,  0);
+  -webkit-transform: translate3d(0, 100%, 0);
+  transform: translate3d(0, 100%, 0);
   position: absolute;
   z-index: 10;
   display: -webkit-box;
@@ -18188,8 +18454,8 @@ ion-picker-cmp {
 .picker-ios .picker-above-highlight {
   left: 0;
   top: 0;
-  -webkit-transform: translate3d(0,  0,  90px);
-  transform: translate3d(0,  0,  90px);
+  -webkit-transform: translate3d(0, 0, 90px);
+  transform: translate3d(0, 0, 90px);
   position: absolute;
   z-index: 10;
   display: block;
@@ -18203,8 +18469,8 @@ ion-picker-cmp {
 .picker-ios .picker-below-highlight {
   left: 0;
   top: 115px;
-  -webkit-transform: translate3d(0,  0,  90px);
-  transform: translate3d(0,  0,  90px);
+  -webkit-transform: translate3d(0, 0, 90px);
+  transform: translate3d(0, 0, 90px);
   position: absolute;
   z-index: 11;
   display: block;
@@ -18292,8 +18558,8 @@ ion-picker-cmp {
 .picker-md .picker-above-highlight {
   left: 0;
   top: 0;
-  -webkit-transform: translate3d(0,  0,  90px);
-  transform: translate3d(0,  0,  90px);
+  -webkit-transform: translate3d(0, 0, 90px);
+  transform: translate3d(0, 0, 90px);
   position: absolute;
   z-index: 10;
   width: 100%;
@@ -18306,8 +18572,8 @@ ion-picker-cmp {
 .picker-md .picker-below-highlight {
   left: 0;
   top: 115px;
-  -webkit-transform: translate3d(0,  0,  90px);
-  transform: translate3d(0,  0,  90px);
+  -webkit-transform: translate3d(0, 0, 90px);
+  transform: translate3d(0, 0, 90px);
   position: absolute;
   z-index: 11;
   width: 100%;
@@ -18410,8 +18676,8 @@ ion-picker-cmp {
 .picker-wp .picker-above-highlight {
   left: 0;
   top: 0;
-  -webkit-transform: translate3d(0,  0,  90px);
-  transform: translate3d(0,  0,  90px);
+  -webkit-transform: translate3d(0, 0, 90px);
+  transform: translate3d(0, 0, 90px);
   position: absolute;
   z-index: 10;
   width: 100%;
@@ -18424,8 +18690,8 @@ ion-picker-cmp {
 .picker-wp .picker-below-highlight {
   left: 0;
   top: 115px;
-  -webkit-transform: translate3d(0,  0,  90px);
-  transform: translate3d(0,  0,  90px);
+  -webkit-transform: translate3d(0, 0, 90px);
+  transform: translate3d(0, 0, 90px);
   position: absolute;
   z-index: 11;
   width: 100%;
@@ -18614,7 +18880,8 @@ ion-popover {
   margin: 8px 11px 8px 8px;
 }
 
-.item-ios .radio-ios[item-left], .item-ios .radio-ios[item-start] {
+.item-ios .radio-ios[item-left],
+.item-ios .radio-ios[item-start] {
   margin: 8px 21px 8px 3px;
 }
 
@@ -18742,7 +19009,8 @@ ion-popover {
   margin: 9px 10px 9px 0;
 }
 
-.item-md .radio-md[item-left], .item-md .radio-md[item-start] {
+.item-md .radio-md[item-left],
+.item-md .radio-md[item-start] {
   margin: 11px 36px 10px 4px;
 }
 
@@ -18868,7 +19136,8 @@ ion-popover {
   margin: 9px 20px 9px 4px;
 }
 
-.item-wp .radio-wp[item-right], .item-wp .radio-wp[item-end] {
+.item-wp .radio-wp[item-right],
+.item-wp .radio-wp[item-end] {
   -webkit-box-ordinal-group: 1;
   -webkit-order: 0;
   -ms-flex-order: 0;
@@ -19046,8 +19315,8 @@ ion-range ion-icon {
 .range-ios .range-pin {
   text-align: center;
   border-radius: 50px;
-  -webkit-transform: translate3d(0,  28px,  0) scale(0.01);
-  transform: translate3d(0,  28px,  0) scale(0.01);
+  -webkit-transform: translate3d(0, 28px, 0) scale(0.01);
+  transform: translate3d(0, 28px, 0) scale(0.01);
   position: relative;
   top: -20px;
   display: inline-block;
@@ -19063,8 +19332,8 @@ ion-range ion-icon {
 }
 
 .range-ios .range-knob-pressed .range-pin {
-  -webkit-transform: translate3d(0,  0,  0) scale(1);
-  transform: translate3d(0,  0,  0) scale(1);
+  -webkit-transform: translate3d(0, 0, 0) scale(1);
+  transform: translate3d(0, 0, 0) scale(1);
 }
 
 .range-ios.range-disabled {
@@ -19193,8 +19462,8 @@ ion-range ion-icon {
   padding: 8px 0;
   text-align: center;
   border-radius: 50%;
-  -webkit-transform: translate3d(0,  28px,  0) scale(0.01);
-  transform: translate3d(0,  28px,  0) scale(0.01);
+  -webkit-transform: translate3d(0, 28px, 0) scale(0.01);
+  transform: translate3d(0, 28px, 0) scale(0.01);
   position: relative;
   top: -20px;
   display: inline-block;
@@ -19230,8 +19499,8 @@ ion-range ion-icon {
 }
 
 .range-md .range-knob-pressed .range-pin {
-  -webkit-transform: translate3d(0,  0,  0) scale(1);
-  transform: translate3d(0,  0,  0) scale(1);
+  -webkit-transform: translate3d(0, 0, 0) scale(1);
+  transform: translate3d(0, 0, 0) scale(1);
 }
 
 .range-md:not(.range-has-pin) .range-knob-pressed .range-knob {
@@ -19435,8 +19704,8 @@ ion-range ion-icon {
 .range-wp .range-pin {
   text-align: center;
   border-radius: 50px;
-  -webkit-transform: translate3d(0,  28px,  0) scale(0.01);
-  transform: translate3d(0,  28px,  0) scale(0.01);
+  -webkit-transform: translate3d(0, 28px, 0) scale(0.01);
+  transform: translate3d(0, 28px, 0) scale(0.01);
   position: relative;
   top: -24px;
   display: inline-block;
@@ -19452,8 +19721,8 @@ ion-range ion-icon {
 }
 
 .range-wp .range-knob-pressed .range-pin {
-  -webkit-transform: translate3d(0,  0,  0) scale(1);
-  transform: translate3d(0,  0,  0) scale(1);
+  -webkit-transform: translate3d(0, 0, 0) scale(1);
+  transform: translate3d(0, 0, 0) scale(1);
 }
 
 .range-wp.range-disabled {
@@ -19509,7 +19778,7 @@ ion-refresher.refresher-active {
   display: block;
 }
 
-.has-refresher > .scroll-content {
+.has-refresher>.scroll-content {
   margin-top: -1px;
   border-top: 1px solid #ddd;
   -webkit-transition: -webkit-transform 320ms cubic-bezier(0.36, 0.66, 0.04, 1);
@@ -20000,8 +20269,8 @@ ion-searchbar {
 
 .searchbar-animated .searchbar-ios-cancel {
   margin-right: -100%;
-  -webkit-transform: translate3d(0,  0,  0);
-  transform: translate3d(0,  0,  0);
+  -webkit-transform: translate3d(0, 0, 0);
+  transform: translate3d(0, 0, 0);
   opacity: 0;
   -webkit-transition: all 300ms ease;
   transition: all 300ms ease;
@@ -20504,7 +20773,8 @@ ion-segment {
   line-height: 4rem;
 }
 
-.segment-md .segment-button.activated, .segment-md .segment-button.segment-activated {
+.segment-md .segment-button.activated,
+.segment-md .segment-button.segment-activated {
   border-color: #488aff;
   opacity: 1;
 }
@@ -20528,7 +20798,8 @@ ion-segment {
   color: #488aff;
 }
 
-.segment-md-primary .segment-button.activated, .segment-md-primary .segment-button.segment-activated {
+.segment-md-primary .segment-button.activated,
+.segment-md-primary .segment-button.segment-activated {
   border-color: #488aff;
   color: #488aff;
   opacity: 1;
@@ -20538,7 +20809,8 @@ ion-segment {
   color: #3a3838;
 }
 
-.segment-md-secondary .segment-button.activated, .segment-md-secondary .segment-button.segment-activated {
+.segment-md-secondary .segment-button.activated,
+.segment-md-secondary .segment-button.segment-activated {
   border-color: #3a3838;
   color: #3a3838;
   opacity: 1;
@@ -20548,7 +20820,8 @@ ion-segment {
   color: #f53d3d;
 }
 
-.segment-md-danger .segment-button.activated, .segment-md-danger .segment-button.segment-activated {
+.segment-md-danger .segment-button.activated,
+.segment-md-danger .segment-button.segment-activated {
   border-color: #f53d3d;
   color: #f53d3d;
   opacity: 1;
@@ -20558,7 +20831,8 @@ ion-segment {
   color: #FFFFFC;
 }
 
-.segment-md-light .segment-button.activated, .segment-md-light .segment-button.segment-activated {
+.segment-md-light .segment-button.activated,
+.segment-md-light .segment-button.segment-activated {
   border-color: #FFFFFC;
   color: #FFFFFC;
   opacity: 1;
@@ -20568,7 +20842,8 @@ ion-segment {
   color: #222;
 }
 
-.segment-md-dark .segment-button.activated, .segment-md-dark .segment-button.segment-activated {
+.segment-md-dark .segment-button.activated,
+.segment-md-dark .segment-button.segment-activated {
   border-color: #222;
   color: #222;
   opacity: 1;
@@ -20616,7 +20891,8 @@ ion-segment {
   color: #488aff;
 }
 
-.segment-wp-primary .segment-button.activated, .segment-wp-primary .segment-button.segment-activated {
+.segment-wp-primary .segment-button.activated,
+.segment-wp-primary .segment-button.segment-activated {
   border-color: #488aff;
   color: #488aff;
   opacity: 1;
@@ -20626,7 +20902,8 @@ ion-segment {
   color: #3a3838;
 }
 
-.segment-wp-secondary .segment-button.activated, .segment-wp-secondary .segment-button.segment-activated {
+.segment-wp-secondary .segment-button.activated,
+.segment-wp-secondary .segment-button.segment-activated {
   border-color: #3a3838;
   color: #3a3838;
   opacity: 1;
@@ -20636,7 +20913,8 @@ ion-segment {
   color: #f53d3d;
 }
 
-.segment-wp-danger .segment-button.activated, .segment-wp-danger .segment-button.segment-activated {
+.segment-wp-danger .segment-button.activated,
+.segment-wp-danger .segment-button.segment-activated {
   border-color: #f53d3d;
   color: #f53d3d;
   opacity: 1;
@@ -20646,7 +20924,8 @@ ion-segment {
   color: #FFFFFC;
 }
 
-.segment-wp-light .segment-button.activated, .segment-wp-light .segment-button.segment-activated {
+.segment-wp-light .segment-button.activated,
+.segment-wp-light .segment-button.segment-activated {
   border-color: #FFFFFC;
   color: #FFFFFC;
   opacity: 1;
@@ -20656,7 +20935,8 @@ ion-segment {
   color: #222;
 }
 
-.segment-wp-dark .segment-button.activated, .segment-wp-dark .segment-button.segment-activated {
+.segment-wp-dark .segment-button.activated,
+.segment-wp-dark .segment-button.segment-activated {
   border-color: #222;
   color: #222;
   opacity: 1;
@@ -20831,7 +21111,7 @@ ion-select {
   float: left;
 }
 
-.swiper-container-vertical > .swiper-wrapper {
+.swiper-container-vertical>.swiper-wrapper {
   -webkit-box-orient: vertical;
   -webkit-box-direction: normal;
   -webkit-flex-direction: column;
@@ -20859,17 +21139,17 @@ ion-select {
 
 .swiper-container-android .swiper-slide,
 .swiper-wrapper {
-  -webkit-transform: translate3d(0,  0,  0);
-  transform: translate3d(0,  0,  0);
+  -webkit-transform: translate3d(0, 0, 0);
+  transform: translate3d(0, 0, 0);
 }
 
-.swiper-container-multirow > .swiper-wrapper {
+.swiper-container-multirow>.swiper-wrapper {
   -webkit-flex-wrap: wrap;
   -ms-flex-wrap: wrap;
   flex-wrap: wrap;
 }
 
-.swiper-container-free-mode > .swiper-wrapper {
+.swiper-container-free-mode>.swiper-wrapper {
   margin: 0 auto;
   -webkit-transition-timing-function: ease-out;
   transition-timing-function: ease-out;
@@ -20992,8 +21272,8 @@ ion-select {
 
 .swiper-pagination {
   text-align: center;
-  -webkit-transform: translate3d(0,  0,  0);
-  transform: translate3d(0,  0,  0);
+  -webkit-transform: translate3d(0, 0, 0);
+  transform: translate3d(0, 0, 0);
   position: absolute;
   z-index: 10;
   -webkit-transition: 300ms;
@@ -21007,7 +21287,7 @@ ion-select {
 
 .swiper-pagination-fraction,
 .swiper-pagination-custom,
-.swiper-container-horizontal > .swiper-pagination-bullets {
+.swiper-container-horizontal>.swiper-pagination-bullets {
   left: 0;
   bottom: 10px;
   width: 100%;
@@ -21056,19 +21336,19 @@ button.swiper-pagination-bullet {
   background: #000;
 }
 
-.swiper-container-vertical > .swiper-pagination-bullets {
+.swiper-container-vertical>.swiper-pagination-bullets {
   right: 10px;
   top: 50%;
-  -webkit-transform: translate3d(0,  -50%,  0);
-  transform: translate3d(0,  -50%,  0);
+  -webkit-transform: translate3d(0, -50%, 0);
+  transform: translate3d(0, -50%, 0);
 }
 
-.swiper-container-vertical > .swiper-pagination-bullets .swiper-pagination-bullet {
+.swiper-container-vertical>.swiper-pagination-bullets .swiper-pagination-bullet {
   margin: 5px 0;
   display: block;
 }
 
-.swiper-container-horizontal > .swiper-pagination-bullets .swiper-pagination-bullet {
+.swiper-container-horizontal>.swiper-pagination-bullets .swiper-pagination-bullet {
   margin: 0 5px;
 }
 
@@ -21095,14 +21375,14 @@ button.swiper-pagination-bullet {
   transform-origin: right top;
 }
 
-.swiper-container-horizontal > .swiper-pagination-progress {
+.swiper-container-horizontal>.swiper-pagination-progress {
   left: 0;
   top: 0;
   width: 100%;
   height: 4px;
 }
 
-.swiper-container-vertical > .swiper-pagination-progress {
+.swiper-container-vertical>.swiper-pagination-progress {
   left: 0;
   top: 0;
   width: 4px;
@@ -21230,7 +21510,7 @@ button.swiper-pagination-bullet {
 .swiper-container-cube .swiper-slide-active,
 .swiper-container-cube .swiper-slide-next,
 .swiper-container-cube .swiper-slide-prev,
-.swiper-container-cube .swiper-slide-next + .swiper-slide {
+.swiper-container-cube .swiper-slide-next+.swiper-slide {
   visibility: visible;
   pointer-events: auto;
 }
@@ -21286,9 +21566,9 @@ button.swiper-pagination-bullet {
   height: 100%;
 }
 
-.swiper-zoom-container > img,
-.swiper-zoom-container > svg,
-.swiper-zoom-container > canvas {
+.swiper-zoom-container>img,
+.swiper-zoom-container>svg,
+.swiper-zoom-container>canvas {
   max-width: 100%;
   max-height: 100%;
   -o-object-fit: contain;
@@ -21303,7 +21583,7 @@ button.swiper-pagination-bullet {
   touch-action: none;
 }
 
-.swiper-container-horizontal > .swiper-scrollbar {
+.swiper-container-horizontal>.swiper-scrollbar {
   left: 1%;
   bottom: 3px;
   position: absolute;
@@ -21312,7 +21592,7 @@ button.swiper-pagination-bullet {
   height: 5px;
 }
 
-.swiper-container-vertical > .swiper-scrollbar {
+.swiper-container-vertical>.swiper-scrollbar {
   right: 3px;
   top: 1%;
   position: absolute;
@@ -21469,6 +21749,7 @@ ion-spinner.spinner-paused svg {
   0% {
     opacity: 1;
   }
+
   100% {
     opacity: 0;
   }
@@ -21478,6 +21759,7 @@ ion-spinner.spinner-paused svg {
   0% {
     opacity: 1;
   }
+
   100% {
     opacity: 0;
   }
@@ -21488,6 +21770,7 @@ ion-spinner.spinner-paused svg {
     -webkit-transform: scale(1, 1);
     transform: scale(1, 1);
   }
+
   100% {
     -webkit-transform: scale(0, 0);
     transform: scale(0, 0);
@@ -21499,6 +21782,7 @@ ion-spinner.spinner-paused svg {
     -webkit-transform: scale(1, 1);
     transform: scale(1, 1);
   }
+
   100% {
     -webkit-transform: scale(0, 0);
     transform: scale(0, 0);
@@ -21510,6 +21794,7 @@ ion-spinner.spinner-paused svg {
     -webkit-transform: rotate(0deg);
     transform: rotate(0deg);
   }
+
   100% {
     -webkit-transform: rotate(360deg);
     transform: rotate(360deg);
@@ -21521,6 +21806,7 @@ ion-spinner.spinner-paused svg {
     -webkit-transform: rotate(0deg);
     transform: rotate(0deg);
   }
+
   100% {
     -webkit-transform: rotate(360deg);
     transform: rotate(360deg);
@@ -21533,11 +21819,13 @@ ion-spinner.spinner-paused svg {
     -webkit-transform: scale(1, 1);
     transform: scale(1, 1);
   }
+
   50% {
     opacity: .3;
     -webkit-transform: scale(0.4, 0.4);
     transform: scale(0.4, 0.4);
   }
+
   100% {
     opacity: .9;
     -webkit-transform: scale(1, 1);
@@ -21551,11 +21839,13 @@ ion-spinner.spinner-paused svg {
     -webkit-transform: scale(1, 1);
     transform: scale(1, 1);
   }
+
   50% {
     opacity: .3;
     -webkit-transform: scale(0.4, 0.4);
     transform: scale(0.4, 0.4);
   }
+
   100% {
     opacity: .9;
     -webkit-transform: scale(1, 1);
@@ -21831,8 +22121,8 @@ ion-spinner.spinner-paused svg {
   display: none;
 }
 
-.split-pane-visible > .split-pane-side,
-.split-pane-visible > .split-pane-main {
+.split-pane-visible>.split-pane-side,
+.split-pane-visible>.split-pane-main {
   left: 0;
   right: 0;
   top: 0;
@@ -21847,7 +22137,7 @@ ion-spinner.spinner-paused svg {
   box-shadow: none !important;
 }
 
-.split-pane-visible > .split-pane-side {
+.split-pane-visible>.split-pane-side {
   -webkit-flex-shrink: 0;
   -ms-flex-negative: 0;
   flex-shrink: 0;
@@ -21857,22 +22147,22 @@ ion-spinner.spinner-paused svg {
   order: -1;
 }
 
-.split-pane-visible > .split-pane-main,
-.split-pane-visible > ion-nav.split-pane-side,
-.split-pane-visible > ion-tabs.split-pane-side,
-.split-pane-visible > ion-menu.menu-enabled {
+.split-pane-visible>.split-pane-main,
+.split-pane-visible>ion-nav.split-pane-side,
+.split-pane-visible>ion-tabs.split-pane-side,
+.split-pane-visible>ion-menu.menu-enabled {
   display: block;
 }
 
-.split-pane-visible > ion-split-pane.split-pane-side,
-.split-pane-visible > ion-split-pane.split-pane-main {
+.split-pane-visible>ion-split-pane.split-pane-side,
+.split-pane-visible>ion-split-pane.split-pane-main {
   display: -webkit-box;
   display: -webkit-flex;
   display: -ms-flexbox;
   display: flex;
 }
 
-.split-pane-visible > ion-menu.menu-enabled > .menu-inner {
+.split-pane-visible>ion-menu.menu-enabled>.menu-inner {
   left: 0;
   right: 0;
   width: auto;
@@ -21882,70 +22172,70 @@ ion-spinner.spinner-paused svg {
   transform: none !important;
 }
 
-.split-pane-visible > ion-menu.menu-enabled > .ion-backdrop {
+.split-pane-visible>ion-menu.menu-enabled>.ion-backdrop {
   display: hidden !important;
 }
 
-.split-pane-visible > .split-pane-side[side=start] {
+.split-pane-visible>.split-pane-side[side=start] {
   -webkit-box-ordinal-group: 0;
   -webkit-order: -1;
   -ms-flex-order: -1;
   order: -1;
 }
 
-.split-pane-visible > .split-pane-side[side=end] {
+.split-pane-visible>.split-pane-side[side=end] {
   -webkit-box-ordinal-group: 2;
   -webkit-order: 1;
   -ms-flex-order: 1;
   order: 1;
 }
 
-.split-pane-visible > .split-pane-side[side=left] {
+.split-pane-visible>.split-pane-side[side=left] {
   -webkit-box-ordinal-group: 0;
   -webkit-order: -1;
   -ms-flex-order: -1;
   order: -1;
 }
 
-.split-pane-visible > .split-pane-side[side=right] {
+.split-pane-visible>.split-pane-side[side=right] {
   -webkit-box-ordinal-group: 2;
   -webkit-order: 1;
   -ms-flex-order: 1;
   order: 1;
 }
 
-.split-pane-ios.split-pane-visible > .split-pane-side {
+.split-pane-ios.split-pane-visible>.split-pane-side {
   min-width: 270px;
   max-width: 28%;
   border-right: 0.55px solid #c8c7cc;
   border-left: 0;
 }
 
-.split-pane-ios.split-pane-visible > .split-pane-side[side=right] {
+.split-pane-ios.split-pane-visible>.split-pane-side[side=right] {
   border-right: 0;
   border-left: 0.55px solid #c8c7cc;
 }
 
-.split-pane-md.split-pane-visible > .split-pane-side {
+.split-pane-md.split-pane-visible>.split-pane-side {
   min-width: 270px;
   max-width: 28%;
   border-right: 1px solid #dedede;
   border-left: 0;
 }
 
-.split-pane-md.split-pane-visible > .split-pane-side[side=right] {
+.split-pane-md.split-pane-visible>.split-pane-side[side=right] {
   border-right: 0;
   border-left: 1px solid #dedede;
 }
 
-.split-pane-wp.split-pane-visible > .split-pane-side {
+.split-pane-wp.split-pane-visible>.split-pane-side {
   min-width: 270px;
   max-width: 28%;
   border-right: 1px solid transparent;
   border-left: 0;
 }
 
-.split-pane-wp.split-pane-visible > .split-pane-side[side=right] {
+.split-pane-wp.split-pane-visible>.split-pane-side[side=right] {
   border-right: 0;
   border-left: 1px solid transparent;
 }
@@ -21971,7 +22261,7 @@ ion-spinner.spinner-paused svg {
   opacity: 1;
 }
 
-[tabsPlacement=top] > .tabbar {
+[tabsPlacement=top]>.tabbar {
   top: 0;
   bottom: auto;
 }
@@ -22355,25 +22645,25 @@ ion-spinner.spinner-paused svg {
 
 .tabs-md .tab-button[aria-selected=true] .tab-button-icon {
   color: #B2B29F;
-  -webkit-transform: translate3d(0,  -2px,  0);
-  transform: translate3d(0,  -2px,  0);
+  -webkit-transform: translate3d(0, -2px, 0);
+  transform: translate3d(0, -2px, 0);
 }
 
 .tabs-md[tabsLayout=icon-right] .tab-button[aria-selected=true] .tab-button-icon,
 .tabs-md[tabsLayout=icon-end] .tab-button[aria-selected=true] .tab-button-icon {
-  -webkit-transform: translate3d(2px,  0,  0);
-  transform: translate3d(2px,  0,  0);
+  -webkit-transform: translate3d(2px, 0, 0);
+  transform: translate3d(2px, 0, 0);
 }
 
 .tabs-md[tabsLayout=icon-bottom] .tab-button[aria-selected=true] .tab-button-icon {
-  -webkit-transform: translate3d(0,  2px,  0);
-  transform: translate3d(0,  2px,  0);
+  -webkit-transform: translate3d(0, 2px, 0);
+  transform: translate3d(0, 2px, 0);
 }
 
 .tabs-md[tabsLayout=icon-left] .tab-button[aria-selected=true] .tab-button-icon,
 .tabs-md[tabsLayout=icon-start] .tab-button[aria-selected=true] .tab-button-icon {
-  -webkit-transform: translate3d(-2px,  0,  0);
-  transform: translate3d(-2px,  0,  0);
+  -webkit-transform: translate3d(-2px, 0, 0);
+  transform: translate3d(-2px, 0, 0);
 }
 
 .tabs-md[tabsLayout=icon-hide] .tab-button,
@@ -22402,7 +22692,7 @@ ion-spinner.spinner-paused svg {
   transition-duration: 300ms;
 }
 
-.tabs-md[tabsHighlight=true][tabsPlacement=bottom] > .tabbar > .tab-highlight {
+.tabs-md[tabsHighlight=true][tabsPlacement=bottom]>.tabbar>.tab-highlight {
   top: 0;
 }
 
@@ -22711,16 +23001,16 @@ ion-toast {
 }
 
 .toast-ios .toast-wrapper.toast-top {
-  -webkit-transform: translate3d(0,  -100%,  0);
-  transform: translate3d(0,  -100%,  0);
+  -webkit-transform: translate3d(0, -100%, 0);
+  transform: translate3d(0, -100%, 0);
   margin: constant(safe-area-inset-top) auto auto;
   margin: env(safe-area-inset-top) auto auto;
   top: 0;
 }
 
 .toast-ios .toast-wrapper.toast-bottom {
-  -webkit-transform: translate3d(0,  100%,  0);
-  transform: translate3d(0,  100%,  0);
+  -webkit-transform: translate3d(0, 100%, 0);
+  transform: translate3d(0, 100%, 0);
   margin: auto auto constant(safe-area-inset-bottom);
   margin: auto auto env(safe-area-inset-bottom);
   bottom: 0;
@@ -22749,14 +23039,14 @@ ion-toast {
 }
 
 .toast-md .toast-wrapper.toast-top {
-  -webkit-transform: translate3d(0,  -100%,  0);
-  transform: translate3d(0,  -100%,  0);
+  -webkit-transform: translate3d(0, -100%, 0);
+  transform: translate3d(0, -100%, 0);
   top: 0;
 }
 
 .toast-md .toast-wrapper.toast-bottom {
-  -webkit-transform: translate3d(0,  100%,  0);
-  transform: translate3d(0,  100%,  0);
+  -webkit-transform: translate3d(0, 100%, 0);
+  transform: translate3d(0, 100%, 0);
   bottom: 0;
 }
 
@@ -22873,8 +23163,8 @@ ion-toast {
 }
 
 .toggle-ios.toggle-checked .toggle-inner {
-  -webkit-transform: translate3d(19px,  0,  0);
-  transform: translate3d(19px,  0,  0);
+  -webkit-transform: translate3d(19px, 0, 0);
+  transform: translate3d(19px, 0, 0);
 }
 
 .toggle-ios.toggle-activated.toggle-checked .toggle-inner::before {
@@ -22973,8 +23263,8 @@ ion-toast {
 }
 
 .toggle-md.toggle-checked .toggle-inner {
-  -webkit-transform: translate3d(16px,  0,  0);
-  transform: translate3d(16px,  0,  0);
+  -webkit-transform: translate3d(16px, 0, 0);
+  transform: translate3d(16px, 0, 0);
   background-color: #488aff;
 }
 
@@ -23087,8 +23377,8 @@ ion-toast {
 }
 
 .toggle-wp.toggle-checked .toggle-inner {
-  -webkit-transform: translate3d(22px,  0,  0);
-  transform: translate3d(22px,  0,  0);
+  -webkit-transform: translate3d(22px, 0, 0);
+  transform: translate3d(22px, 0, 0);
   background-color: #fff;
 }
 
@@ -24853,9 +25143,9 @@ ion-navbar.toolbar {
 }
 
 .header-md::after,
-.tabs-md[tabsPlacement="top"] > .tabbar::after,
+.tabs-md[tabsPlacement="top"]>.tabbar::after,
 .footer-md::before,
-.tabs-md[tabsPlacement="bottom"] > .tabbar::before {
+.tabs-md[tabsPlacement="bottom"]>.tabbar::before {
   left: 0;
   bottom: -5px;
   background-position: left 0 top -2px;
@@ -24868,7 +25158,7 @@ ion-navbar.toolbar {
 }
 
 .footer-md::before,
-.tabs-md[tabsPlacement="bottom"] > .tabbar::before {
+.tabs-md[tabsPlacement="bottom"]>.tabbar::before {
   top: -2px;
   bottom: auto;
   background-position: left 0 top 0;
@@ -24877,8 +25167,8 @@ ion-navbar.toolbar {
 
 .header-md[no-border]::after,
 .footer-md[no-border]::before,
-.tabs-md[tabsPlacement="top"][no-border] > .tabbar::after,
-.tabs-md[tabsPlacement="bottom"][no-border] > .tabbar::before {
+.tabs-md[tabsPlacement="top"][no-border]>.tabbar::after,
+.tabs-md[tabsPlacement="bottom"][no-border]>.tabbar::before {
   display: none;
 }
 
@@ -27691,13 +27981,13 @@ ion-navbar.toolbar {
   display: none;
 }
 
-.ios ion-nav > .ion-page > .toolbar.statusbar-padding:first-child,
-.ios ion-nav > .ion-page > ion-header > .toolbar.statusbar-padding:first-child,
-.ios ion-tab > .ion-page > .toolbar.statusbar-padding:first-child,
-.ios ion-tab > .ion-page > ion-header > .toolbar.statusbar-padding:first-child,
-.ios ion-tabs > .ion-page.tab-subpage > ion-header > .toolbar.statusbar-padding:first-child,
-.ios ion-menu > .menu-inner > .toolbar.statusbar-padding:first-child,
-.ios ion-menu > .menu-inner > ion-header > .toolbar.statusbar-padding:first-child {
+.ios ion-nav>.ion-page>.toolbar.statusbar-padding:first-child,
+.ios ion-nav>.ion-page>ion-header>.toolbar.statusbar-padding:first-child,
+.ios ion-tab>.ion-page>.toolbar.statusbar-padding:first-child,
+.ios ion-tab>.ion-page>ion-header>.toolbar.statusbar-padding:first-child,
+.ios ion-tabs>.ion-page.tab-subpage>ion-header>.toolbar.statusbar-padding:first-child,
+.ios ion-menu>.menu-inner>.toolbar.statusbar-padding:first-child,
+.ios ion-menu>.menu-inner>ion-header>.toolbar.statusbar-padding:first-child {
   padding-top: calc(20px + 4px);
   padding-top: calc(constant(safe-area-inset-top) + 4px);
   padding-top: calc(env(safe-area-inset-top) + 4px);
@@ -27706,51 +27996,51 @@ ion-navbar.toolbar {
   min-height: calc(44px + env(safe-area-inset-top));
 }
 
-.ios ion-nav > .ion-page > ion-content.statusbar-padding:first-child .scroll-content,
-.ios ion-nav > .ion-page > ion-header > ion-content.statusbar-padding:first-child .scroll-content,
-.ios ion-tab > .ion-page > ion-content.statusbar-padding:first-child .scroll-content,
-.ios ion-tab > .ion-page > ion-header > ion-content.statusbar-padding:first-child .scroll-content,
-.ios ion-tabs > .ion-page.tab-subpage > ion-header > ion-content.statusbar-padding:first-child .scroll-content,
-.ios ion-menu > .menu-inner > ion-content.statusbar-padding:first-child .scroll-content,
-.ios ion-menu > .menu-inner > ion-header > ion-content.statusbar-padding:first-child .scroll-content {
+.ios ion-nav>.ion-page>ion-content.statusbar-padding:first-child .scroll-content,
+.ios ion-nav>.ion-page>ion-header>ion-content.statusbar-padding:first-child .scroll-content,
+.ios ion-tab>.ion-page>ion-content.statusbar-padding:first-child .scroll-content,
+.ios ion-tab>.ion-page>ion-header>ion-content.statusbar-padding:first-child .scroll-content,
+.ios ion-tabs>.ion-page.tab-subpage>ion-header>ion-content.statusbar-padding:first-child .scroll-content,
+.ios ion-menu>.menu-inner>ion-content.statusbar-padding:first-child .scroll-content,
+.ios ion-menu>.menu-inner>ion-header>ion-content.statusbar-padding:first-child .scroll-content {
   padding-top: 20px;
   padding-top: constant(safe-area-inset-top);
   padding-top: env(safe-area-inset-top);
 }
 
-.ios ion-nav > .ion-page > ion-content.statusbar-padding:first-child[padding] .scroll-content,
-.ios ion-nav > .ion-page > ion-content.statusbar-padding:first-child[padding-top] .scroll-content,
-.ios ion-nav > .ion-page > ion-header > ion-content.statusbar-padding:first-child[padding] .scroll-content,
-.ios ion-nav > .ion-page > ion-header > ion-content.statusbar-padding:first-child[padding-top] .scroll-content,
-.ios ion-tab > .ion-page > ion-content.statusbar-padding:first-child[padding] .scroll-content,
-.ios ion-tab > .ion-page > ion-content.statusbar-padding:first-child[padding-top] .scroll-content,
-.ios ion-tab > .ion-page > ion-header > ion-content.statusbar-padding:first-child[padding] .scroll-content,
-.ios ion-tab > .ion-page > ion-header > ion-content.statusbar-padding:first-child[padding-top] .scroll-content,
-.ios ion-tabs > .ion-page.tab-subpage > ion-header > ion-content.statusbar-padding:first-child[padding] .scroll-content,
-.ios ion-tabs > .ion-page.tab-subpage > ion-header > ion-content.statusbar-padding:first-child[padding-top] .scroll-content,
-.ios ion-menu > .menu-inner > ion-content.statusbar-padding:first-child[padding] .scroll-content,
-.ios ion-menu > .menu-inner > ion-content.statusbar-padding:first-child[padding-top] .scroll-content,
-.ios ion-menu > .menu-inner > ion-header > ion-content.statusbar-padding:first-child[padding] .scroll-content,
-.ios ion-menu > .menu-inner > ion-header > ion-content.statusbar-padding:first-child[padding-top] .scroll-content {
+.ios ion-nav>.ion-page>ion-content.statusbar-padding:first-child[padding] .scroll-content,
+.ios ion-nav>.ion-page>ion-content.statusbar-padding:first-child[padding-top] .scroll-content,
+.ios ion-nav>.ion-page>ion-header>ion-content.statusbar-padding:first-child[padding] .scroll-content,
+.ios ion-nav>.ion-page>ion-header>ion-content.statusbar-padding:first-child[padding-top] .scroll-content,
+.ios ion-tab>.ion-page>ion-content.statusbar-padding:first-child[padding] .scroll-content,
+.ios ion-tab>.ion-page>ion-content.statusbar-padding:first-child[padding-top] .scroll-content,
+.ios ion-tab>.ion-page>ion-header>ion-content.statusbar-padding:first-child[padding] .scroll-content,
+.ios ion-tab>.ion-page>ion-header>ion-content.statusbar-padding:first-child[padding-top] .scroll-content,
+.ios ion-tabs>.ion-page.tab-subpage>ion-header>ion-content.statusbar-padding:first-child[padding] .scroll-content,
+.ios ion-tabs>.ion-page.tab-subpage>ion-header>ion-content.statusbar-padding:first-child[padding-top] .scroll-content,
+.ios ion-menu>.menu-inner>ion-content.statusbar-padding:first-child[padding] .scroll-content,
+.ios ion-menu>.menu-inner>ion-content.statusbar-padding:first-child[padding-top] .scroll-content,
+.ios ion-menu>.menu-inner>ion-header>ion-content.statusbar-padding:first-child[padding] .scroll-content,
+.ios ion-menu>.menu-inner>ion-header>ion-content.statusbar-padding:first-child[padding-top] .scroll-content {
   padding-top: calc(16px + 20px);
   padding-top: constant(safe-area-inset-top);
   padding-top: env(safe-area-inset-top);
 }
 
-.ios ion-nav > .ion-page > .toolbar.statusbar-padding:first-child ion-segment,
-.ios ion-nav > .ion-page > .toolbar.statusbar-padding:first-child ion-title,
-.ios ion-nav > .ion-page > ion-header > .toolbar.statusbar-padding:first-child ion-segment,
-.ios ion-nav > .ion-page > ion-header > .toolbar.statusbar-padding:first-child ion-title,
-.ios ion-tab > .ion-page > .toolbar.statusbar-padding:first-child ion-segment,
-.ios ion-tab > .ion-page > .toolbar.statusbar-padding:first-child ion-title,
-.ios ion-tab > .ion-page > ion-header > .toolbar.statusbar-padding:first-child ion-segment,
-.ios ion-tab > .ion-page > ion-header > .toolbar.statusbar-padding:first-child ion-title,
-.ios ion-tabs > .ion-page.tab-subpage > ion-header > .toolbar.statusbar-padding:first-child ion-segment,
-.ios ion-tabs > .ion-page.tab-subpage > ion-header > .toolbar.statusbar-padding:first-child ion-title,
-.ios ion-menu > .menu-inner > .toolbar.statusbar-padding:first-child ion-segment,
-.ios ion-menu > .menu-inner > .toolbar.statusbar-padding:first-child ion-title,
-.ios ion-menu > .menu-inner > ion-header > .toolbar.statusbar-padding:first-child ion-segment,
-.ios ion-menu > .menu-inner > ion-header > .toolbar.statusbar-padding:first-child ion-title {
+.ios ion-nav>.ion-page>.toolbar.statusbar-padding:first-child ion-segment,
+.ios ion-nav>.ion-page>.toolbar.statusbar-padding:first-child ion-title,
+.ios ion-nav>.ion-page>ion-header>.toolbar.statusbar-padding:first-child ion-segment,
+.ios ion-nav>.ion-page>ion-header>.toolbar.statusbar-padding:first-child ion-title,
+.ios ion-tab>.ion-page>.toolbar.statusbar-padding:first-child ion-segment,
+.ios ion-tab>.ion-page>.toolbar.statusbar-padding:first-child ion-title,
+.ios ion-tab>.ion-page>ion-header>.toolbar.statusbar-padding:first-child ion-segment,
+.ios ion-tab>.ion-page>ion-header>.toolbar.statusbar-padding:first-child ion-title,
+.ios ion-tabs>.ion-page.tab-subpage>ion-header>.toolbar.statusbar-padding:first-child ion-segment,
+.ios ion-tabs>.ion-page.tab-subpage>ion-header>.toolbar.statusbar-padding:first-child ion-title,
+.ios ion-menu>.menu-inner>.toolbar.statusbar-padding:first-child ion-segment,
+.ios ion-menu>.menu-inner>.toolbar.statusbar-padding:first-child ion-title,
+.ios ion-menu>.menu-inner>ion-header>.toolbar.statusbar-padding:first-child ion-segment,
+.ios ion-menu>.menu-inner>ion-header>.toolbar.statusbar-padding:first-child ion-title {
   padding-top: 20px;
   padding-top: constant(safe-area-inset-top);
   padding-top: env(safe-area-inset-top);
@@ -27763,7 +28053,7 @@ ion-navbar.toolbar {
 }
 
 @media only screen and (max-width: 767px) {
-  .ios .modal-wrapper > .ion-page > ion-header > .toolbar.statusbar-padding:first-child {
+  .ios .modal-wrapper>.ion-page>ion-header>.toolbar.statusbar-padding:first-child {
     padding-top: calc(20px + 4px);
     padding-top: calc(constant(safe-area-inset-top) + 4px);
     padding-top: calc(env(safe-area-inset-top) + 4px);
@@ -27771,19 +28061,22 @@ ion-navbar.toolbar {
     min-height: calc(44px + constant(safe-area-inset-top));
     min-height: calc(44px + env(safe-area-inset-top));
   }
-  .ios .modal-wrapper > .ion-page > ion-header > ion-content.statusbar-padding:first-child .scroll-content {
+
+  .ios .modal-wrapper>.ion-page>ion-header>ion-content.statusbar-padding:first-child .scroll-content {
     padding-top: 20px;
     padding-top: constant(safe-area-inset-top);
     padding-top: env(safe-area-inset-top);
   }
-  .ios .modal-wrapper > .ion-page > ion-header > ion-content.statusbar-padding:first-child[padding] .scroll-content,
-  .ios .modal-wrapper > .ion-page > ion-header > ion-content.statusbar-padding:first-child[padding-top] .scroll-content {
+
+  .ios .modal-wrapper>.ion-page>ion-header>ion-content.statusbar-padding:first-child[padding] .scroll-content,
+  .ios .modal-wrapper>.ion-page>ion-header>ion-content.statusbar-padding:first-child[padding-top] .scroll-content {
     padding-top: calc(16px + 20px);
     padding-top: constant(safe-area-inset-top);
     padding-top: env(safe-area-inset-top);
   }
-  .ios .modal-wrapper > .ion-page > ion-header > .toolbar.statusbar-padding:first-child ion-segment,
-  .ios .modal-wrapper > .ion-page > ion-header > .toolbar.statusbar-padding:first-child ion-title {
+
+  .ios .modal-wrapper>.ion-page>ion-header>.toolbar.statusbar-padding:first-child ion-segment,
+  .ios .modal-wrapper>.ion-page>ion-header>.toolbar.statusbar-padding:first-child ion-title {
     padding-top: 20px;
     padding-top: constant(safe-area-inset-top);
     padding-top: env(safe-area-inset-top);
@@ -27808,13 +28101,13 @@ ion-navbar.toolbar {
   min-height: calc(44px + env(safe-area-inset-bottom));
 }
 
-.md ion-nav > .ion-page > .toolbar.statusbar-padding:first-child,
-.md ion-nav > .ion-page > ion-header > .toolbar.statusbar-padding:first-child,
-.md ion-tab > .ion-page > .toolbar.statusbar-padding:first-child,
-.md ion-tab > .ion-page > ion-header > .toolbar.statusbar-padding:first-child,
-.md ion-tabs > .ion-page.tab-subpage > ion-header > .toolbar.statusbar-padding:first-child,
-.md ion-menu > .menu-inner > .toolbar.statusbar-padding:first-child,
-.md ion-menu > .menu-inner > ion-header > .toolbar.statusbar-padding:first-child {
+.md ion-nav>.ion-page>.toolbar.statusbar-padding:first-child,
+.md ion-nav>.ion-page>ion-header>.toolbar.statusbar-padding:first-child,
+.md ion-tab>.ion-page>.toolbar.statusbar-padding:first-child,
+.md ion-tab>.ion-page>ion-header>.toolbar.statusbar-padding:first-child,
+.md ion-tabs>.ion-page.tab-subpage>ion-header>.toolbar.statusbar-padding:first-child,
+.md ion-menu>.menu-inner>.toolbar.statusbar-padding:first-child,
+.md ion-menu>.menu-inner>ion-header>.toolbar.statusbar-padding:first-child {
   padding-top: calc(20px + 4px);
   padding-top: calc(constant(safe-area-inset-top) + 4px);
   padding-top: calc(env(safe-area-inset-top) + 4px);
@@ -27823,39 +28116,39 @@ ion-navbar.toolbar {
   min-height: calc(56px + env(safe-area-inset-top));
 }
 
-.md ion-nav > .ion-page > ion-content.statusbar-padding:first-child .scroll-content,
-.md ion-nav > .ion-page > ion-header > ion-content.statusbar-padding:first-child .scroll-content,
-.md ion-tab > .ion-page > ion-content.statusbar-padding:first-child .scroll-content,
-.md ion-tab > .ion-page > ion-header > ion-content.statusbar-padding:first-child .scroll-content,
-.md ion-tabs > .ion-page.tab-subpage > ion-header > ion-content.statusbar-padding:first-child .scroll-content,
-.md ion-menu > .menu-inner > ion-content.statusbar-padding:first-child .scroll-content,
-.md ion-menu > .menu-inner > ion-header > ion-content.statusbar-padding:first-child .scroll-content {
+.md ion-nav>.ion-page>ion-content.statusbar-padding:first-child .scroll-content,
+.md ion-nav>.ion-page>ion-header>ion-content.statusbar-padding:first-child .scroll-content,
+.md ion-tab>.ion-page>ion-content.statusbar-padding:first-child .scroll-content,
+.md ion-tab>.ion-page>ion-header>ion-content.statusbar-padding:first-child .scroll-content,
+.md ion-tabs>.ion-page.tab-subpage>ion-header>ion-content.statusbar-padding:first-child .scroll-content,
+.md ion-menu>.menu-inner>ion-content.statusbar-padding:first-child .scroll-content,
+.md ion-menu>.menu-inner>ion-header>ion-content.statusbar-padding:first-child .scroll-content {
   padding-top: 20px;
   padding-top: constant(safe-area-inset-top);
   padding-top: env(safe-area-inset-top);
 }
 
-.md ion-nav > .ion-page > ion-content.statusbar-padding:first-child[padding] .scroll-content,
-.md ion-nav > .ion-page > ion-content.statusbar-padding:first-child[padding-top] .scroll-content,
-.md ion-nav > .ion-page > ion-header > ion-content.statusbar-padding:first-child[padding] .scroll-content,
-.md ion-nav > .ion-page > ion-header > ion-content.statusbar-padding:first-child[padding-top] .scroll-content,
-.md ion-tab > .ion-page > ion-content.statusbar-padding:first-child[padding] .scroll-content,
-.md ion-tab > .ion-page > ion-content.statusbar-padding:first-child[padding-top] .scroll-content,
-.md ion-tab > .ion-page > ion-header > ion-content.statusbar-padding:first-child[padding] .scroll-content,
-.md ion-tab > .ion-page > ion-header > ion-content.statusbar-padding:first-child[padding-top] .scroll-content,
-.md ion-tabs > .ion-page.tab-subpage > ion-header > ion-content.statusbar-padding:first-child[padding] .scroll-content,
-.md ion-tabs > .ion-page.tab-subpage > ion-header > ion-content.statusbar-padding:first-child[padding-top] .scroll-content,
-.md ion-menu > .menu-inner > ion-content.statusbar-padding:first-child[padding] .scroll-content,
-.md ion-menu > .menu-inner > ion-content.statusbar-padding:first-child[padding-top] .scroll-content,
-.md ion-menu > .menu-inner > ion-header > ion-content.statusbar-padding:first-child[padding] .scroll-content,
-.md ion-menu > .menu-inner > ion-header > ion-content.statusbar-padding:first-child[padding-top] .scroll-content {
+.md ion-nav>.ion-page>ion-content.statusbar-padding:first-child[padding] .scroll-content,
+.md ion-nav>.ion-page>ion-content.statusbar-padding:first-child[padding-top] .scroll-content,
+.md ion-nav>.ion-page>ion-header>ion-content.statusbar-padding:first-child[padding] .scroll-content,
+.md ion-nav>.ion-page>ion-header>ion-content.statusbar-padding:first-child[padding-top] .scroll-content,
+.md ion-tab>.ion-page>ion-content.statusbar-padding:first-child[padding] .scroll-content,
+.md ion-tab>.ion-page>ion-content.statusbar-padding:first-child[padding-top] .scroll-content,
+.md ion-tab>.ion-page>ion-header>ion-content.statusbar-padding:first-child[padding] .scroll-content,
+.md ion-tab>.ion-page>ion-header>ion-content.statusbar-padding:first-child[padding-top] .scroll-content,
+.md ion-tabs>.ion-page.tab-subpage>ion-header>ion-content.statusbar-padding:first-child[padding] .scroll-content,
+.md ion-tabs>.ion-page.tab-subpage>ion-header>ion-content.statusbar-padding:first-child[padding-top] .scroll-content,
+.md ion-menu>.menu-inner>ion-content.statusbar-padding:first-child[padding] .scroll-content,
+.md ion-menu>.menu-inner>ion-content.statusbar-padding:first-child[padding-top] .scroll-content,
+.md ion-menu>.menu-inner>ion-header>ion-content.statusbar-padding:first-child[padding] .scroll-content,
+.md ion-menu>.menu-inner>ion-header>ion-content.statusbar-padding:first-child[padding-top] .scroll-content {
   padding-top: calc(16px + 20px);
   padding-top: constant(safe-area-inset-top);
   padding-top: env(safe-area-inset-top);
 }
 
 @media only screen and (max-width: 767px) {
-  .md .modal-wrapper > .ion-page > ion-header > .toolbar.statusbar-padding:first-child {
+  .md .modal-wrapper>.ion-page>ion-header>.toolbar.statusbar-padding:first-child {
     padding-top: calc(20px + 4px);
     padding-top: calc(constant(safe-area-inset-top) + 4px);
     padding-top: calc(env(safe-area-inset-top) + 4px);
@@ -27863,13 +28156,15 @@ ion-navbar.toolbar {
     min-height: calc(56px + constant(safe-area-inset-top));
     min-height: calc(56px + env(safe-area-inset-top));
   }
-  .md .modal-wrapper > .ion-page > ion-header > ion-content.statusbar-padding:first-child .scroll-content {
+
+  .md .modal-wrapper>.ion-page>ion-header>ion-content.statusbar-padding:first-child .scroll-content {
     padding-top: 20px;
     padding-top: constant(safe-area-inset-top);
     padding-top: env(safe-area-inset-top);
   }
-  .md .modal-wrapper > .ion-page > ion-header > ion-content.statusbar-padding:first-child[padding] .scroll-content,
-  .md .modal-wrapper > .ion-page > ion-header > ion-content.statusbar-padding:first-child[padding-top] .scroll-content {
+
+  .md .modal-wrapper>.ion-page>ion-header>ion-content.statusbar-padding:first-child[padding] .scroll-content,
+  .md .modal-wrapper>.ion-page>ion-header>ion-content.statusbar-padding:first-child[padding-top] .scroll-content {
     padding-top: calc(16px + 20px);
     padding-top: constant(safe-area-inset-top);
     padding-top: env(safe-area-inset-top);
@@ -27888,13 +28183,13 @@ ion-navbar.toolbar {
   min-height: calc(56px + env(safe-area-inset-bottom));
 }
 
-.wp ion-nav > .ion-page > .toolbar.statusbar-padding:first-child,
-.wp ion-nav > .ion-page > ion-header > .toolbar.statusbar-padding:first-child,
-.wp ion-tab > .ion-page > .toolbar.statusbar-padding:first-child,
-.wp ion-tab > .ion-page > ion-header > .toolbar.statusbar-padding:first-child,
-.wp ion-tabs > .ion-page.tab-subpage > ion-header > .toolbar.statusbar-padding:first-child,
-.wp ion-menu > .menu-inner > .toolbar.statusbar-padding:first-child,
-.wp ion-menu > .menu-inner > ion-header > .toolbar.statusbar-padding:first-child {
+.wp ion-nav>.ion-page>.toolbar.statusbar-padding:first-child,
+.wp ion-nav>.ion-page>ion-header>.toolbar.statusbar-padding:first-child,
+.wp ion-tab>.ion-page>.toolbar.statusbar-padding:first-child,
+.wp ion-tab>.ion-page>ion-header>.toolbar.statusbar-padding:first-child,
+.wp ion-tabs>.ion-page.tab-subpage>ion-header>.toolbar.statusbar-padding:first-child,
+.wp ion-menu>.menu-inner>.toolbar.statusbar-padding:first-child,
+.wp ion-menu>.menu-inner>ion-header>.toolbar.statusbar-padding:first-child {
   padding-top: calc(20px + 4px);
   padding-top: calc(constant(safe-area-inset-top) + 4px);
   padding-top: calc(env(safe-area-inset-top) + 4px);
@@ -27903,39 +28198,39 @@ ion-navbar.toolbar {
   min-height: calc(46px + env(safe-area-inset-top));
 }
 
-.wp ion-nav > .ion-page > ion-content.statusbar-padding:first-child .scroll-content,
-.wp ion-nav > .ion-page > ion-header > ion-content.statusbar-padding:first-child .scroll-content,
-.wp ion-tab > .ion-page > ion-content.statusbar-padding:first-child .scroll-content,
-.wp ion-tab > .ion-page > ion-header > ion-content.statusbar-padding:first-child .scroll-content,
-.wp ion-tabs > .ion-page.tab-subpage > ion-header > ion-content.statusbar-padding:first-child .scroll-content,
-.wp ion-menu > .menu-inner > ion-content.statusbar-padding:first-child .scroll-content,
-.wp ion-menu > .menu-inner > ion-header > ion-content.statusbar-padding:first-child .scroll-content {
+.wp ion-nav>.ion-page>ion-content.statusbar-padding:first-child .scroll-content,
+.wp ion-nav>.ion-page>ion-header>ion-content.statusbar-padding:first-child .scroll-content,
+.wp ion-tab>.ion-page>ion-content.statusbar-padding:first-child .scroll-content,
+.wp ion-tab>.ion-page>ion-header>ion-content.statusbar-padding:first-child .scroll-content,
+.wp ion-tabs>.ion-page.tab-subpage>ion-header>ion-content.statusbar-padding:first-child .scroll-content,
+.wp ion-menu>.menu-inner>ion-content.statusbar-padding:first-child .scroll-content,
+.wp ion-menu>.menu-inner>ion-header>ion-content.statusbar-padding:first-child .scroll-content {
   padding-top: 20px;
   padding-top: constant(safe-area-inset-top);
   padding-top: env(safe-area-inset-top);
 }
 
-.wp ion-nav > .ion-page > ion-content.statusbar-padding:first-child[padding] .scroll-content,
-.wp ion-nav > .ion-page > ion-content.statusbar-padding:first-child[padding-top] .scroll-content,
-.wp ion-nav > .ion-page > ion-header > ion-content.statusbar-padding:first-child[padding] .scroll-content,
-.wp ion-nav > .ion-page > ion-header > ion-content.statusbar-padding:first-child[padding-top] .scroll-content,
-.wp ion-tab > .ion-page > ion-content.statusbar-padding:first-child[padding] .scroll-content,
-.wp ion-tab > .ion-page > ion-content.statusbar-padding:first-child[padding-top] .scroll-content,
-.wp ion-tab > .ion-page > ion-header > ion-content.statusbar-padding:first-child[padding] .scroll-content,
-.wp ion-tab > .ion-page > ion-header > ion-content.statusbar-padding:first-child[padding-top] .scroll-content,
-.wp ion-tabs > .ion-page.tab-subpage > ion-header > ion-content.statusbar-padding:first-child[padding] .scroll-content,
-.wp ion-tabs > .ion-page.tab-subpage > ion-header > ion-content.statusbar-padding:first-child[padding-top] .scroll-content,
-.wp ion-menu > .menu-inner > ion-content.statusbar-padding:first-child[padding] .scroll-content,
-.wp ion-menu > .menu-inner > ion-content.statusbar-padding:first-child[padding-top] .scroll-content,
-.wp ion-menu > .menu-inner > ion-header > ion-content.statusbar-padding:first-child[padding] .scroll-content,
-.wp ion-menu > .menu-inner > ion-header > ion-content.statusbar-padding:first-child[padding-top] .scroll-content {
+.wp ion-nav>.ion-page>ion-content.statusbar-padding:first-child[padding] .scroll-content,
+.wp ion-nav>.ion-page>ion-content.statusbar-padding:first-child[padding-top] .scroll-content,
+.wp ion-nav>.ion-page>ion-header>ion-content.statusbar-padding:first-child[padding] .scroll-content,
+.wp ion-nav>.ion-page>ion-header>ion-content.statusbar-padding:first-child[padding-top] .scroll-content,
+.wp ion-tab>.ion-page>ion-content.statusbar-padding:first-child[padding] .scroll-content,
+.wp ion-tab>.ion-page>ion-content.statusbar-padding:first-child[padding-top] .scroll-content,
+.wp ion-tab>.ion-page>ion-header>ion-content.statusbar-padding:first-child[padding] .scroll-content,
+.wp ion-tab>.ion-page>ion-header>ion-content.statusbar-padding:first-child[padding-top] .scroll-content,
+.wp ion-tabs>.ion-page.tab-subpage>ion-header>ion-content.statusbar-padding:first-child[padding] .scroll-content,
+.wp ion-tabs>.ion-page.tab-subpage>ion-header>ion-content.statusbar-padding:first-child[padding-top] .scroll-content,
+.wp ion-menu>.menu-inner>ion-content.statusbar-padding:first-child[padding] .scroll-content,
+.wp ion-menu>.menu-inner>ion-content.statusbar-padding:first-child[padding-top] .scroll-content,
+.wp ion-menu>.menu-inner>ion-header>ion-content.statusbar-padding:first-child[padding] .scroll-content,
+.wp ion-menu>.menu-inner>ion-header>ion-content.statusbar-padding:first-child[padding-top] .scroll-content {
   padding-top: calc(16px + 20px);
   padding-top: constant(safe-area-inset-top);
   padding-top: env(safe-area-inset-top);
 }
 
 @media only screen and (max-width: 767px) {
-  .wp .modal-wrapper > .ion-page > ion-header > .toolbar.statusbar-padding:first-child {
+  .wp .modal-wrapper>.ion-page>ion-header>.toolbar.statusbar-padding:first-child {
     padding-top: calc(20px + 4px);
     padding-top: calc(constant(safe-area-inset-top) + 4px);
     padding-top: calc(env(safe-area-inset-top) + 4px);
@@ -27943,13 +28238,15 @@ ion-navbar.toolbar {
     min-height: calc(46px + constant(safe-area-inset-top));
     min-height: calc(46px + env(safe-area-inset-top));
   }
-  .wp .modal-wrapper > .ion-page > ion-header > ion-content.statusbar-padding:first-child .scroll-content {
+
+  .wp .modal-wrapper>.ion-page>ion-header>ion-content.statusbar-padding:first-child .scroll-content {
     padding-top: 20px;
     padding-top: constant(safe-area-inset-top);
     padding-top: env(safe-area-inset-top);
   }
-  .wp .modal-wrapper > .ion-page > ion-header > ion-content.statusbar-padding:first-child[padding] .scroll-content,
-  .wp .modal-wrapper > .ion-page > ion-header > ion-content.statusbar-padding:first-child[padding-top] .scroll-content {
+
+  .wp .modal-wrapper>.ion-page>ion-header>ion-content.statusbar-padding:first-child[padding] .scroll-content,
+  .wp .modal-wrapper>.ion-page>ion-header>ion-content.statusbar-padding:first-child[padding-top] .scroll-content {
     padding-top: calc(16px + 20px);
     padding-top: constant(safe-area-inset-top);
     padding-top: env(safe-area-inset-top);
@@ -28512,7 +28809,7 @@ page-login .login-field.input-has-focus {
   border-bottom-color: #f5a500 !important;
 }
 
-page-login .login-field ion-icon[item-start] + .item-inner {
+page-login .login-field ion-icon[item-start]+.item-inner {
   margin-left: 0;
 }
 
@@ -28559,7 +28856,7 @@ page-login .login-keep.item-md {
   margin-top: 14px;
 }
 
-page-login .login-keep ion-checkbox[item-start] + .item-inner {
+page-login .login-keep ion-checkbox[item-start]+.item-inner {
   margin-left: 0;
 }
 
@@ -28952,6 +29249,7 @@ page-welcome .splash-bg {
   from {
     background-position: 0 0;
   }
+
   to {
     background-position: 100% 0;
   }
@@ -28961,6 +29259,7 @@ page-welcome .splash-bg {
   from {
     background-position: 0 0;
   }
+
   to {
     background-position: 100% 0;
   }
@@ -28999,6 +29298,7 @@ page-welcome button.login {
 page-welcome button.login.activated {
   background-color: gainsboro;
 }
+
 /* ===== TEMA HPS (cabecalho, barra de abas e menu do veiculo) ===== */
 .toolbar-md .toolbar-background,
 .toolbar-ios .toolbar-background,
@@ -29149,13 +29449,14 @@ page-veiculo-menu ion-list .item ion-icon[item-start]::before {
   font-size: 21px !important;
 }
 
-page-veiculo-menu ion-list .item ion-icon[item-start] + .item-inner {
+page-veiculo-menu ion-list .item ion-icon[item-start]+.item-inner {
   margin-left: 0 !important;
 }
 
 page-veiculo-menu .button-effect {
   display: none;
 }
+
 /* contraste do login: cartao transparente, campos brancos com texto escuro */
 page-login .login-field.item,
 page-login .login-field.item-md {
@@ -29226,6 +29527,7 @@ page-login .login-keep .checkbox-md .checkbox-checked {
   border-color: #f5a500 !important;
   background-color: #f5a500 !important;
 }
+
 /* campo de busca dentro do cabecalho escuro (ex.: busca de clientes) */
 .toolbar .searchbar-input,
 .toolbar .searchbar-ios .searchbar-input,
@@ -29296,4 +29598,53 @@ page-rastro .rastro-distancia strong {
   color: #f5a500;
   font-weight: 700;
 }
+
+/* filtro de velocidade (tela de filtro) */
+page-search .filtro-velocidade .vel-campos {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 8px;
+  margin: 6px 0;
+}
+
+page-search .filtro-velocidade .vel-op,
+page-search .filtro-velocidade .vel-valor {
+  height: 34px;
+  border: 1px solid #c8ced8;
+  border-radius: 8px;
+  background: #fff;
+  color: #111827;
+  font-size: 1em;
+  outline: none;
+}
+
+page-search .filtro-velocidade .vel-op {
+  width: 58px;
+  padding: 0 6px;
+  text-align: center;
+  cursor: pointer;
+}
+
+page-search .filtro-velocidade .vel-valor {
+  width: 90px;
+  padding: 0 10px;
+  text-align: right;
+}
+
+page-search .filtro-velocidade .vel-op:focus,
+page-search .filtro-velocidade .vel-valor:focus {
+  border-color: #f5a500;
+  box-shadow: 0 0 0 3px rgba(245, 165, 0, 0.25);
+}
+
+page-search .item-md.filtro-velocidade .label-md {
+  color: #999;
+}
+
+page-search .filtro-velocidade .vel-unidade {
+  color: #6b7280;
+  font-size: 0.9em;
+}
+
 /* ===== FIM TEMA HPS ===== */
