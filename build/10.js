@@ -20,7 +20,6 @@ webpackJsonp([10], {
                 return c > 3 && r && Object.defineProperty(target, key, r), r;
             };
 
-
             var SearchPageModule = /** @class */ (function () {
                 function SearchPageModule() {
                 }
