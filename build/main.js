@@ -1338,34 +1338,6 @@ webpackJsonp([31], {
             };
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
             // The translate loader needs to know where to load i18n files
             // in Ionic's static asset pipeline.
             function createTranslateLoader(http) {
@@ -2032,8 +2004,6 @@ webpackJsonp([31], {
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "c", function () { return __WEBPACK_IMPORTED_MODULE_2__settings_settings__["a"]; });
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__user_user__ = __webpack_require__(412);
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "d", function () { return __WEBPACK_IMPORTED_MODULE_3__user_user__["a"]; });
-
-
 
 
             //# sourceMappingURL=index.js.map
